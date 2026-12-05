@@ -1,460 +1,1738 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VK Tech Media Digital Marketing | Performance, Affiliate &amp; Influencer Agency</title>
-    <meta name="description" content="VK Tech Media Digital Marketing is an MSME &amp; GST-registered performance marketing, regional influencer network, and affiliate user-acquisition agency in Andhra Pradesh, India.">
-    <style>
-        :root {
-            --primary: #0f172a;
-            --secondary: #1e3a8a;
-            --accent: #2563eb;
-            --bg-light: #f8fafc;
-            --text-dark: #1e293b;
-            --text-muted: #475569;
-            --border: #e2e8f0;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageMetaTitle">VK Tech Media Digital Marketing | Influencer, Affiliate &amp; Performance Marketing Agency</title>
+  <meta name="description" content="ROI-driven Influencer Marketing, Performance Affiliate Campaigns (CPA/CPL), and Regional Creator Networks across Telugu & Kannada markets by VK Tech Media Digital Marketing." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            navy: { 900: '#0B132B', 800: '#1C2541', 700: '#3A506B' },
+            brandBlue: '#2563EB',
+            brandOrange: '#F97316',
+          }
         }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            color: var(--text-dark);
-            line-height: 1.65;
-            background-color: #ffffff;
-        }
-        header {
-            background: var(--primary);
-            color: #ffffff;
-            padding: 1rem 5%;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            border-bottom: 1px solid #1e293b;
-        }
-        .brand {
-            display: flex;
-            flex-direction: column;
-        }
-        .brand-name {
-            font-size: 1.2rem;
-            font-weight: 700;
-            letter-spacing: 0.4px;
-            color: #ffffff;
-        }
-        .brand-sub {
-            font-size: 0.75rem;
-            color: #94a3b8;
-        }
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.2rem;
-            margin-top: 0.3rem;
-        }
-        nav a {
-            color: #cbd5e1;
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: color 0.2s;
-        }
-        nav a:hover {
-            color: #ffffff;
-        }
-        .hero {
-            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #2563eb 100%);
-            color: #ffffff;
-            padding: 5rem 5%;
-            text-align: center;
-        }
-        .hero-badge {
-            display: inline-block;
-            background: rgba(255, 255, 255, 0.14);
-            border: 1px solid rgba(255, 255, 255, 0.25);
-            padding: 0.35rem 0.9rem;
-            border-radius: 999px;
-            font-size: 0.82rem;
-            margin-bottom: 1.2rem;
-            color: #e0e7ff;
-        }
-        .hero h1 {
-            font-size: 2.35rem;
-            max-width: 850px;
-            margin: 0 auto 1rem;
-            line-height: 1.25;
-        }
-        .hero p {
-            max-width: 760px;
-            margin: 0 auto 2rem;
-            font-size: 1.08rem;
-            color: #e2e8f0;
-        }
-        .hero-actions {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-        .btn-primary {
-            background: #ffffff;
-            color: var(--primary);
-            padding: 0.8rem 1.8rem;
-            border-radius: 6px;
-            font-weight: 700;
-            text-decoration: none;
-        }
-        .btn-outline {
-            border: 1px solid rgba(255, 255, 255, 0.5);
-            color: #ffffff;
-            padding: 0.8rem 1.8rem;
-            border-radius: 6px;
-            font-weight: 600;
-            text-decoration: none;
-        }
-        section {
-            padding: 4rem 5%;
-            max-width: 1160px;
-            margin: 0 auto;
-        }
-        .section-title {
-            color: var(--primary);
-            font-size: 1.85rem;
-            margin-bottom: 0.5rem;
-        }
-        .section-desc {
-            color: var(--text-muted);
-            margin-bottom: 2rem;
-            max-width: 800px;
-        }
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
-        .card {
-            background: var(--bg-light);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 1.6rem;
-        }
-        .card h3 {
-            color: var(--secondary);
-            margin-bottom: 0.6rem;
-            font-size: 1.15rem;
-        }
-        .card p, .card li {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-        .card ul {
-            margin-left: 1.2rem;
-            margin-top: 0.5rem;
-        }
-        .credentials-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 1rem;
-            background: #eff6ff;
-            border: 1px solid #bfdbfe;
-            border-radius: 10px;
-            padding: 1.5rem;
-            margin-top: 1.5rem;
-        }
-        .cred-item span {
-            display: block;
-            font-size: 0.78rem;
-            text-transform: uppercase;
-            color: #1d4ed8;
-            font-weight: 700;
-            letter-spacing: 0.5px;
-        }
-        .cred-item strong {
-            font-size: 0.98rem;
-            color: var(--primary);
-        }
-        .workflow-box {
-            background: var(--bg-light);
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 2rem;
-            margin-top: 1rem;
-        }
-        .steps {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 1.2rem;
-            margin-top: 1.2rem;
-        }
-        .step {
-            background: #ffffff;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 1.2rem;
-        }
-        .step-num {
-            display: inline-block;
-            background: var(--accent);
-            color: #ffffff;
-            width: 26px;
-            height: 26px;
-            border-radius: 50%;
-            text-align: center;
-            line-height: 26px;
-            font-size: 0.85rem;
-            font-weight: 700;
-            margin-bottom: 0.6rem;
-        }
-        .policies-wrapper {
-            background: var(--bg-light);
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-            padding: 4rem 5%;
-        }
-        .policies-inner {
-            max-width: 1160px;
-            margin: 0 auto;
-        }
-        .policy-card {
-            background: #ffffff;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 1.6rem;
-            margin-bottom: 1.5rem;
-        }
-        .policy-card h3 {
-            color: var(--primary);
-            margin-bottom: 0.6rem;
-        }
-        .policy-card ul {
-            margin-left: 1.4rem;
-            color: var(--text-muted);
-            font-size: 0.94rem;
-        }
-        .policy-card li {
-            margin-bottom: 0.4rem;
-        }
-        footer {
-            background: var(--primary);
-            color: #cbd5e1;
-            padding: 3rem 5% 2rem;
-            font-size: 0.92rem;
-        }
-        .footer-grid {
-            max-width: 1160px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 2rem;
-        }
-        footer h4 {
-            color: #ffffff;
-            margin-bottom: 0.8rem;
-            font-size: 1.05rem;
-        }
-        footer p {
-            margin-bottom: 0.35rem;
-            color: #94a3b8;
-        }
-        .footer-bottom {
-            max-width: 1160px;
-            margin: 2rem auto 0;
-            padding-top: 1.2rem;
-            border-top: 1px solid #1e293b;
-            text-align: center;
-            font-size: 0.85rem;
-            color: #64748b;
-        }
-    </style>
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #FFFFFF; color: #0B132B; }
+    .hero-pattern {
+      background-color: #F8FAFC;
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .card-shadow { box-shadow: 0 10px 30px -5px rgba(11, 19, 43, 0.08), 0 4px 12px -2px rgba(11, 19, 43, 0.04); }
+    .form-shadow { box-shadow: 0 20px 50px -12px rgba(11, 19, 43, 0.16); }
+    .creator-card:hover .creator-avatar { transform: scale(1.06); }
+    .creator-avatar { transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+    input[type=range] { -webkit-appearance: none; width: 100%; background: transparent; }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none; height: 24px; width: 24px; border-radius: 50%;
+      background: #F97316; border: 3px solid #FFFFFF; box-shadow: 0 2px 8px rgba(249, 115, 22, 0.5);
+      cursor: pointer; margin-top: -8px;
+    }
+    input[type=range]::-webkit-slider-runnable-track {
+      width: 100%; height: 8px; cursor: pointer; background: #E2E8F0; border-radius: 999px;
+    }
+    @keyframes floatPulse { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    .animate-float { animation: floatPulse 3s ease-in-out infinite; }
+  </style>
 </head>
-<body>
+<body class="antialiased selection:bg-blue-600 selection:text-white overflow-x-hidden">
 
-<header>
-    <div class="brand">
-        <span class="brand-name">VK TECH MEDIA DIGITAL MARKETING</span>
-        <span class="brand-sub">MSME &amp; GST Registered Performance &amp; Influencer Agency</span>
+  <!-- Toast Banner -->
+  <div id="toastBanner" class="fixed top-5 right-5 z-[110] hidden">
+    <div class="bg-navy-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 text-sm font-semibold">
+      <span id="toastIcon" class="w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-black">✓</span>
+      <span id="toastMessage">Saved successfully!</span>
     </div>
-    <nav>
-        <a href="#about">About Us</a>
-        <a href="#services">Services</a>
-        <a href="#payout-model">Operations &amp; Payouts</a>
-        <a href="#policies">Legal Policies</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+  </div>
 
-<div class="hero">
-    <div class="hero-badge">Official Agency Portal • GSTIN: 37OVVPK4684L1Z5 • SAC: 998361</div>
-    <h1>Scalable Performance Marketing, Regional Influencer Networks &amp; Verified User Acquisition</h1>
-    <p>VK Tech Media Digital Marketing connects leading financial, fintech, and consumer brands with high-converting regional creators and verified end-users across India.</p>
-    <div class="hero-actions">
-        <a href="#services" class="btn-primary">Explore Our Services</a>
-        <a href="#contact" class="btn-outline">Contact &amp; Compliance Desk</a>
+  <!-- =====================================================================
+       PUBLIC FRONTEND VIEW (NO ADMIN BUTTON OR LINK ANYWHERE)
+       ===================================================================== -->
+  <div id="publicSiteView">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-navy-900 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+      <span class="inline-flex items-center gap-2 flex-wrap justify-center">
+        <span id="topBadgeText" class="px-2 py-0.5 rounded-full bg-orange-500 text-white text-[11px] font-bold uppercase tracking-wide">Creator &amp; CPA Network</span>
+        <span id="topAnnouncementText">Partner with <strong><span class="dynamic-network-count">500+</span> Verified Regional Creators</strong> for High-ROI Influencer &amp; Performance Campaigns!</span>
+      </span>
     </div>
-</div>
 
-<section id="about">
-    <h2 class="section-title">About VK Tech Media Digital Marketing</h2>
-    <p class="section-desc">
-        Founded by Proprietor <strong>Kuruva Vinod Kumar</strong> and headquartered in Pattikonda, Kurnool District, Andhra Pradesh, <strong>VK Tech Media Digital Marketing</strong> (also operating as <strong>VK Tech Media</strong>) is a registered digital advertising and affiliate marketing agency. We execute measurable CPA, CPS, CPC, and cost-per-reel campaigns across Instagram and YouTube in Telugu, Kannada, Hindi, and Malayalam.
-    </p>
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+        <a href="#" class="flex items-center gap-3 group">
+          <div id="headerLogoContainer" class="shrink-0"></div>
+          <div>
+            <span id="headerBrandTitle" class="block font-extrabold text-navy-900 text-base sm:text-xl tracking-tight leading-none">VK TECH MEDIA</span>
+            <span id="headerBrandSubtitle" class="block text-[11px] sm:text-xs font-semibold text-blue-600 tracking-wider uppercase mt-0.5">Digital Marketing Agency</span>
+          </div>
+        </a>
 
-    <div class="credentials-grid">
-        <div class="cred-item">
-            <span>Legal Business Name</span>
-            <strong>VK TECH MEDIA DIGITAL MARKETING</strong>
-        </div>
-        <div class="cred-item">
-            <span>Constitution &amp; Proprietor</span>
-            <strong>Sole Proprietorship — Kuruva Vinod Kumar</strong>
-        </div>
-        <div class="cred-item">
-            <span>MSME / Udyam Registration</span>
-            <strong>UDYAM-AP-07-0112433 (NIC 73100)</strong>
-        </div>
-        <div class="cred-item">
-            <span>GSTIN &amp; Service Code</span>
-            <strong>37OVVPK4684L1Z5 | SAC: 998361</strong>
-        </div>
-    </div>
-</section>
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+          <a href="#creators" class="hover:text-blue-600 transition flex items-center gap-1.5">
+            <span>Creator Network</span>
+            <span class="px-2 py-0.5 rounded-full bg-blue-50 text-blue-600 text-[11px] font-extrabold dynamic-network-count">500+</span>
+          </a>
+          <a href="#services" class="hover:text-blue-600 transition">Services</a>
+          <a href="#why-us" class="hover:text-blue-600 transition">Why Us</a>
+          <a href="#roi-calculator" class="hover:text-blue-600 transition">ROI Estimator</a>
+          <a href="#faq" class="hover:text-blue-600 transition">FAQs</a>
+        </nav>
 
-<section id="services">
-    <h2 class="section-title">What We Do — Core Services</h2>
-    <p class="section-desc">We operate performance-driven digital marketing workflows backed by S2S attribution tracking, verified lead validation, and transparent tax-compliant settlements.</p>
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a href="#hero-form" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs sm:text-sm shadow-md shadow-orange-500/25 transition">
+            <span>Launch Campaign</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" /></svg>
+          </a>
+        </div>
+      </div>
+    </header>
 
-    <div class="grid-3">
-        <div class="card">
-            <h3>1. Performance &amp; Affiliate Marketing</h3>
-            <p>End-to-end customer acquisition (CPA / CPS / CPC) for SEBI-registered brokerage platforms, digital banking, credit/EMI cards, and consumer applications.</p>
-            <ul>
-                <li>Verified KYC &amp; account activation campaigns</li>
-                <li>Server-to-Server (S2S) postback conversion tracking</li>
-                <li>Real-time lead reconciliation &amp; quality audits</li>
-            </ul>
-        </div>
-        <div class="card">
-            <h3>2. Regional Influencer Marketing</h3>
-            <p>Managed creator partnerships across South and North India producing high-engagement short-form Reels and YouTube integrations.</p>
-            <ul>
-                <li>Curated network across Telugu, Kannada, Hindi &amp; Malayalam</li>
-                <li>Transparent creator invoicing &amp; milestone settlements</li>
-                <li>Brand-safe scripts &amp; compliance-reviewed creatives</li>
-            </ul>
-        </div>
-        <div class="card">
-            <h3>3. Promotional User Rewards &amp; Cashback</h3>
-            <p>Targeted promotional reward programs where verified end-users receive direct cashback incentives after completing partner onboarding milestones.</p>
-            <ul>
-                <li>Automated UPI / IMPS reward disbursements</li>
-                <li>Strict duplicate &amp; KYC verification checks</li>
-                <li>Complete digital audit trail for every payout</li>
-            </ul>
-        </div>
-    </div>
-</section>
+    <!-- HERO SECTION -->
+    <section class="hero-pattern relative pt-10 pb-16 sm:pt-14 sm:pb-24 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
 
-<section id="payout-model">
-    <h2 class="section-title">How Our Campaign &amp; Payout Operations Work</h2>
-    <p class="section-desc">Our payment disbursement workflow is built strictly for verified creator settlements and approved promotional user rewards.</p>
-    <div class="workflow-box">
-        <div class="steps">
-            <div class="step">
-                <div class="step-num">1</div>
-                <h4>Campaign Execution</h4>
-                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">Partner creators publish approved brand campaigns on Instagram and YouTube with tracked attribution links.</p>
+          <div class="lg:col-span-7 space-y-6 pt-2">
+            <div id="heroPillText" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs sm:text-sm font-bold shadow-xs">
+              <span class="w-2.5 h-2.5 rounded-full bg-orange-500 animate-ping"></span>
+              <span>Influencer Marketing • Affiliate CPA • Performance Growth</span>
             </div>
-            <div class="step">
-                <div class="step-num">2</div>
-                <h4>Conversion Verification</h4>
-                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">Leads are validated against official advertiser/network conversion reports (KYC / UCC / Card activation).</p>
+
+            <h1 id="heroHeadline" class="text-3xl sm:text-5xl lg:text-[52px] font-black text-navy-900 leading-[1.12] tracking-tight">
+              Turn Regional Creators Into Verified Customers &amp; Predictable Performance ROI
+            </h1>
+
+            <p id="heroTaglineText" class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+              VK Tech Media Digital Marketing connects high-growth fintech, consumer apps, and D2C brands with vetted Telugu &amp; Kannada creators—powered by high-retention video scripting, affiliate CPA/CPL models, and sub-ID conversion tracking.
+            </p>
+
+            <div id="heroChecklistContainer" class="grid sm:grid-cols-2 gap-3 pt-1"></div>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <a href="#creators" class="px-6 py-3.5 rounded-xl bg-navy-900 hover:bg-blue-600 text-white font-bold text-sm sm:text-base shadow-lg shadow-navy-900/20 transition flex items-center gap-2">
+                <span>Meet Our Top Creators</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3"/></svg>
+              </a>
+              <a href="#roi-calculator" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-navy-900 border border-slate-300 font-bold text-sm sm:text-base transition">
+                Estimate Campaign ROI
+              </a>
             </div>
-            <div class="step">
-                <div class="step-num">3</div>
-                <h4>Compliance &amp; Tax Check</h4>
-                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">Creator invoices (SAC 998361, PAN, bank verification) and user reward eligibility are verified in our ledger.</p>
+
+            <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-4">
+              <div class="bg-white p-4 rounded-2xl border border-slate-200/90 card-shadow">
+                <div id="statConversionsVal" class="text-2xl sm:text-3xl font-black text-navy-900">10,000+</div>
+                <div id="statConversionsLbl" class="text-xs sm:text-sm font-medium text-slate-500 mt-0.5">Verified Conversions</div>
+              </div>
+              <div class="bg-white p-4 rounded-2xl border border-slate-200/90 card-shadow">
+                <div class="text-2xl sm:text-3xl font-black text-blue-600 dynamic-network-count">500+</div>
+                <div id="statCreatorsLbl" class="text-xs sm:text-sm font-medium text-slate-500 mt-0.5">Active Creators</div>
+              </div>
+              <div class="bg-white p-4 rounded-2xl border border-slate-200/90 card-shadow">
+                <div id="statRoasVal" class="text-2xl sm:text-3xl font-black text-orange-500">3.8x</div>
+                <div id="statRoasLbl" class="text-xs sm:text-sm font-medium text-slate-500 mt-0.5">Avg. Campaign ROAS</div>
+              </div>
             </div>
-            <div class="step">
-                <div class="step-num">4</div>
-                <h4>Bank / UPI Disbursement</h4>
-                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem;">Approved creator payouts and promotional user rewards are settled via regulated bank/UPI payout rails.</p>
+          </div>
+
+          <!-- Right Column: Lead Capture Form -->
+          <div id="hero-form" class="lg:col-span-5">
+            <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 form-shadow relative overflow-hidden">
+              <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-blue-600 via-indigo-500 to-orange-500"></div>
+
+              <div class="mb-6">
+                <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-orange-600 bg-orange-50 px-3 py-1 rounded-full mb-2">
+                  Free Creator &amp; Media Plan
+                </div>
+                <h2 class="text-2xl font-extrabold text-navy-900 tracking-tight">Launch Your Campaign</h2>
+                <p class="text-slate-500 text-sm mt-1">Tell us your target audience &amp; conversion goal. Get a shortlisted creator &amp; ROI proposal within 24 hours.</p>
+              </div>
+
+              <form id="proposalForm" class="space-y-4">
+                <div>
+                  <label for="fullName" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Your Name *</label>
+                  <input type="text" id="fullName" name="fullName" required placeholder="e.g., Arjun Reddy"
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 transition" />
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="phone" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+91 98765 43210"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 transition" />
+                  </div>
+                  <div>
+                    <label for="company" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Brand / Company *</label>
+                    <input type="text" id="company" name="company" required placeholder="yourbrand.com"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 transition" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="service" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Campaign Objective *</label>
+                  <select id="service" name="service" required
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 transition">
+                    <option value="Influencer Marketing & Creator Reels">Influencer Marketing &amp; Creator Reels</option>
+                    <option value="Performance Affiliate Marketing (CPA/CPL)">Performance Affiliate Marketing (CPA / CPL)</option>
+                    <option value="Hybrid Reels + Meta Partnership Ads">Hybrid Reels + Meta Partnership Ads</option>
+                    <option value="Brand Awareness & Regional Launch">Brand Awareness &amp; Regional Launch</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="budget" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Monthly Campaign Budget *</label>
+                  <select id="budget" name="budget" required
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 transition">
+                    <option value="₹50,000 – ₹1,50,000">₹50,000 – ₹1,50,000 / month</option>
+                    <option value="₹1,50,000 – ₹5,00,000">₹1,50,000 – ₹5,00,000 / month</option>
+                    <option value="₹5,00,000 – ₹15,00,000">₹5,00,000 – ₹15,00,000 / month</option>
+                    <option value="₹15,00,000+">₹15,00,000+ / month</option>
+                  </select>
+                </div>
+
+                <button type="submit"
+                  class="w-full py-4 px-6 rounded-xl bg-orange-500 hover:bg-orange-600 active:scale-[0.99] text-white font-extrabold text-base shadow-lg shadow-orange-500/30 transition flex items-center justify-center gap-2 cursor-pointer">
+                  <span>Get Custom Creator &amp; ROI Plan</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                </button>
+              </form>
+
+              <div id="confirmationBox" class="hidden space-y-4 py-4">
+                <div class="p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-center">
+                  <div class="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center mx-auto mb-3 shadow-md">✓</div>
+                  <h3 class="text-lg font-extrabold text-navy-900">Proposal Request Received!</h3>
+                  <p class="text-sm text-slate-600 mt-1">
+                    Thank you, <span id="confirmName" class="font-bold text-navy-900">Partner</span>! <span id="confirmOwnerName">Vinod</span> &amp; <strong>VK Tech Media</strong> will reach out shortly.
+                  </p>
+                </div>
+
+                <div class="rounded-2xl bg-slate-900 text-slate-200 p-4 text-xs border border-slate-700">
+                  <div class="flex items-center justify-between mb-2">
+                    <span class="font-bold text-orange-400 uppercase tracking-wider">UTM &amp; Lead Payload</span>
+                    <button type="button" id="copyPayloadBtn" class="px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-[11px] font-semibold text-white transition cursor-pointer">Copy JSON</button>
+                  </div>
+                  <pre id="utmDebugOutput" class="overflow-x-auto text-[11px] text-emerald-300 font-mono leading-relaxed bg-slate-950 p-3 rounded-xl border border-slate-800"></pre>
+                </div>
+
+                <button type="button" id="resetFormBtn" class="w-full py-2.5 rounded-xl border border-slate-300 text-slate-700 hover:bg-slate-50 font-bold text-xs transition cursor-pointer">
+                  Submit Another Inquiry
+                </button>
+              </div>
             </div>
+          </div>
+
         </div>
+      </div>
+    </section>
+
+    <!-- CREATORS SECTION -->
+    <section id="creators" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs font-extrabold uppercase tracking-wider mb-3">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              Exclusive Creator Network • Direct Collaborations
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-black text-navy-900 tracking-tight">Creators &amp; Influencers Working With Us</h2>
+            <p class="text-slate-600 text-base sm:text-lg mt-2.5">
+              We partner directly with high-trust regional voices across Telugu, Kannada, and bilingual markets to deliver authentic brand awareness and verified conversions.
+            </p>
+          </div>
+
+          <div class="bg-navy-900 text-white rounded-2xl p-5 sm:px-7 flex items-center gap-5 shadow-xl border border-slate-800 shrink-0">
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-widest text-cyan-400">Active Creator Roster</div>
+              <div class="flex items-baseline gap-2 mt-0.5">
+                <span class="text-3xl sm:text-4xl font-black text-white dynamic-network-count">500+</span>
+                <span class="text-xs sm:text-sm font-semibold text-slate-300">Verified Influencers</span>
+              </div>
+              <div class="text-[11px] text-slate-400 mt-1">
+                Showing Top <span id="featuredCountLabel" class="text-white font-bold">10</span> Featured • <span id="totalProfilesLabel" class="text-orange-400 font-bold">14</span> Roster Profiles Listed
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="featuredCreatorsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5 sm:gap-6"></div>
+
+        <div class="mt-12 bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-4 text-center md:text-left flex-col sm:flex-row">
+            <div class="flex -space-x-3 shrink-0" id="creatorAvatarStack"></div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-navy-900">
+                Explore Our Full Network of <span class="text-blue-600 dynamic-network-count">500+</span> Regional Influencers
+              </h3>
+              <p class="text-slate-600 text-xs sm:text-sm mt-0.5">
+                Filter creators by Finance, Entertainment, Tech, Lifestyle, Telugu, or Kannada to build your custom brand campaign.
+              </p>
+            </div>
+          </div>
+
+          <button type="button" id="openDirectoryBtn"
+            class="w-full md:w-auto shrink-0 px-7 py-4 rounded-2xl bg-navy-900 hover:bg-blue-600 text-white font-extrabold text-sm shadow-lg shadow-navy-900/20 transition flex items-center justify-center gap-2.5 cursor-pointer">
+            <span>View More Influencers (<span id="viewMoreCountBadge">All</span>)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-16 sm:py-24 bg-slate-50/70 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-extrabold uppercase tracking-wider">Full-Stack Growth Solutions</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-navy-900 mt-3 tracking-tight">Influencer, Affiliate &amp; Performance Marketing Under One Roof</h2>
+        </div>
+        <div id="servicesGrid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section id="why-us" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-orange-100 text-orange-700 text-xs font-extrabold uppercase tracking-wider">The VK Tech Media Advantage</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-navy-900 mt-3 tracking-tight">Why Brands Choose VK Tech Media Over Traditional Agencies</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div class="rounded-3xl p-7 sm:p-8 bg-slate-50 border border-slate-200">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-10 h-10 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center font-black">✕</div>
+              <h3 class="text-xl font-extrabold text-slate-700">Traditional Agencies</h3>
+            </div>
+            <ul id="traditionalConsList" class="space-y-4 text-sm text-slate-600"></ul>
+          </div>
+
+          <div class="rounded-3xl p-7 sm:p-8 bg-navy-900 text-white border-2 border-blue-500 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-orange-500 text-white text-[11px] font-extrabold uppercase">Direct Growth Partner</div>
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-10 h-10 rounded-full bg-emerald-500 text-white flex items-center justify-center font-black">✓</div>
+              <h3 id="whyUsAgencyTitle" class="text-xl font-extrabold text-white">VK Tech Media Digital Marketing</h3>
+            </div>
+            <ul id="agencyProsList" class="space-y-4 text-sm text-slate-200"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROI ESTIMATOR -->
+    <section id="roi-calculator" class="py-16 sm:py-24 bg-gradient-to-br from-navy-900 via-navy-800 to-blue-950 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-extrabold uppercase tracking-wider">Interactive Growth Simulator</span>
+          <h2 class="text-3xl sm:text-4xl font-black mt-3 tracking-tight">Estimate Your Monthly Campaign Impact</h2>
+        </div>
+
+        <div class="bg-white text-navy-900 rounded-3xl p-6 sm:p-10 shadow-2xl grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div>
+              <div class="flex justify-between items-end mb-3">
+                <label for="budgetSlider" class="text-sm font-bold text-slate-600 uppercase tracking-wide">Monthly Budget</label>
+                <span id="budgetDisplay" class="text-2xl sm:text-3xl font-black text-blue-600">₹1,50,000</span>
+              </div>
+              <input type="range" id="budgetSlider" min="50000" max="1000000" step="25000" value="150000" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold text-slate-600 uppercase tracking-wide mb-2.5">Campaign Model</label>
+              <div class="grid grid-cols-3 gap-2.5">
+                <button type="button" data-mix="influencer" class="mix-btn px-3 py-2.5 rounded-xl border-2 border-blue-600 bg-blue-50 text-blue-700 font-bold text-xs sm:text-sm transition cursor-pointer">Creator Reels</button>
+                <button type="button" data-mix="hybrid" class="mix-btn px-3 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-600 hover:border-blue-400 font-bold text-xs sm:text-sm transition cursor-pointer">Hybrid (Ads+Reels)</button>
+                <button type="button" data-mix="cpa" class="mix-btn px-3 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-600 hover:border-blue-400 font-bold text-xs sm:text-sm transition cursor-pointer">Pure CPA/Leads</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 grid sm:grid-cols-3 gap-4">
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-center">
+              <span class="text-xs font-bold uppercase text-slate-400 block">Est. Video Views</span>
+              <span id="estReach" class="text-2xl sm:text-3xl font-black text-navy-900 block mt-2">4.5L+</span>
+              <span class="text-[11px] font-semibold text-emerald-600 mt-1 block">Targeted Reach</span>
+            </div>
+            <div class="p-5 rounded-2xl bg-blue-50 border border-blue-200 text-center">
+              <span class="text-xs font-bold uppercase text-blue-600 block">Est. Bio/Ad Clicks</span>
+              <span id="estClicks" class="text-2xl sm:text-3xl font-black text-blue-700 block mt-2">12,600</span>
+              <span class="text-[11px] font-semibold text-blue-600 mt-1 block">High-Intent Traffic</span>
+            </div>
+            <div class="p-5 rounded-2xl bg-orange-50 border border-orange-200 text-center">
+              <span class="text-xs font-bold uppercase text-orange-600 block">Est. Conversions</span>
+              <span id="estConversions" class="text-2xl sm:text-3xl font-black text-orange-600 block mt-2">693+</span>
+              <span class="text-[11px] font-semibold text-orange-700 mt-1 block">Verified Outcomes</span>
+            </div>
+            <div class="sm:col-span-3 pt-2">
+              <a href="#hero-form" class="w-full py-3.5 px-6 rounded-xl bg-navy-900 hover:bg-blue-600 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                <span>Book This Growth Plan — Request Proposal →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-extrabold uppercase tracking-wider">Frequently Asked Questions</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-navy-900 mt-3 tracking-tight">Everything Brands &amp; Partners Ask</h2>
+        </div>
+        <div id="faqAccordionContainer" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- COMPLIANT FOOTER + FOUNDER TRIGGER -->
+    <footer class="bg-navy-900 text-slate-300 pt-14 pb-24 sm:pb-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-12 gap-8 pb-10 border-b border-slate-800">
+          <div class="md:col-span-6 space-y-3">
+            <div class="flex items-center gap-3">
+              <div id="footerLogoContainer" class="shrink-0"></div>
+              <span id="footerBrandTitle" class="font-extrabold text-white text-lg tracking-tight">VK TECH MEDIA DIGITAL MARKETING</span>
+            </div>
+            <p id="footerAddressBlock" class="text-xs sm:text-sm text-slate-400 leading-relaxed"></p>
+            <div id="footerComplianceBadges" class="flex flex-wrap gap-2 pt-1 text-[11px] font-semibold"></div>
+          </div>
+
+          <div class="md:col-span-3 space-y-2.5 text-sm">
+            <div class="font-bold text-white uppercase tracking-wider text-xs">Platform &amp; Leadership</div>
+            <ul class="space-y-2 text-slate-400 text-xs sm:text-sm">
+              <li><a href="#creators" class="hover:text-white transition">Top Creators (<span class="dynamic-network-count">500+</span>)</a></li>
+              <li><button type="button" id="footerOpenDirBtn" class="hover:text-white transition cursor-pointer">Full Influencer Directory</button></li>
+              <li><a href="#services" class="hover:text-white transition">Influencer &amp; CPA Services</a></li>
+              <li class="pt-1">
+                <button type="button" id="openFounderModalBtn"
+                  class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-blue-600/20 hover:bg-blue-600 text-blue-300 hover:text-white border border-blue-500/30 font-bold text-xs transition cursor-pointer">
+                  <span>👤 Meet the Founder</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3 space-y-2.5 text-sm">
+            <div class="font-bold text-white uppercase tracking-wider text-xs">Connect &amp; Legal</div>
+            <ul id="footerContactLinks" class="space-y-2 text-slate-400 text-xs sm:text-sm"></ul>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+          <p id="footerCopyrightText">© 2026 VK Tech Media Digital Marketing. All Rights Reserved.</p>
+          <p>Influencer Marketing • Affiliate CPA • Performance Growth Partner</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Buttons -->
+    <div class="fixed bottom-4 right-4 z-40 flex flex-col sm:flex-row items-end sm:items-center gap-2.5">
+      <button type="button" id="floatCreatorsBtn" class="px-4 py-3 rounded-full bg-navy-900 hover:bg-blue-600 text-white font-bold text-xs shadow-xl border border-slate-700 transition flex items-center gap-2 cursor-pointer">
+        <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+        <span>All Creators (<span class="dynamic-network-count">500+</span>)</span>
+      </button>
+      <a id="floatingWhatsappLink" href="https://wa.me/919100960619" target="_blank" rel="noopener noreferrer"
+        class="animate-float px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-xs shadow-xl shadow-emerald-600/30 transition flex items-center gap-2">
+        <span>WhatsApp Us</span>
+      </a>
     </div>
-</section>
+  </div>
 
-<div class="policies-wrapper" id="policies">
-    <div class="policies-inner">
-        <h2 class="section-title">Legal, Privacy &amp; Payout Policies</h2>
-        <p class="section-desc">Transparent governance policies for advertisers, affiliate creators, and promotional campaign participants.</p>
+  <!-- =====================================================================
+       LINKEDIN-STYLE FOUNDER CARD MODAL
+       ===================================================================== -->
+  <div id="founderModal" class="modal-backdrop hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl border border-slate-200 relative">
+      <button type="button" class="close-modal-btn absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-slate-900/70 hover:bg-slate-900 text-white flex items-center justify-center font-bold cursor-pointer">✕</button>
 
-        <div class="policy-card" id="terms">
-            <h3>1. Terms &amp; Conditions</h3>
-            <ul>
-                <li>All marketing campaigns executed by VK Tech Media Digital Marketing are governed by formal Insertion Orders (IOs) and official attribution reports from partner advertisers.</li>
-                <li>Creator commissions and service fees are payable only upon verified conversion delivery and submission of valid billing details (PAN, Bank Account/UPI, and SAC 998361 invoice).</li>
-                <li>Promotional cashback or user rewards are offered strictly as a marketing incentive upon successful verification of the required campaign milestone (such as completed KYC or account activation).</li>
-                <li>Any fraudulent, self-referred, duplicate, or policy-violating traffic will be disqualified without payout.</li>
-            </ul>
+      <div id="founderBannerContainer" class="h-36 w-full bg-gradient-to-r from-navy-900 via-blue-700 to-indigo-600 relative overflow-hidden"></div>
+
+      <div class="px-6 sm:px-8 pb-7">
+        <div class="relative -mt-14 mb-4 flex items-end justify-between">
+          <div id="founderAvatarContainer" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl ring-4 ring-white shadow-xl overflow-hidden bg-navy-900 text-white flex items-center justify-center font-black text-3xl"></div>
+          <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-xs font-extrabold">Founder &amp; Proprietor</span>
         </div>
 
-        <div class="policy-card" id="privacy">
-            <h3>2. Privacy Policy</h3>
-            <ul>
-                <li><strong>Data Collected:</strong> We collect essential business and beneficiary information including Name, Mobile Number, Email Address, PAN (for tax compliance), and Bank Account / UPI ID solely for campaign attribution, GST/TDS accounting, and payout processing.</li>
-                <li><strong>Data Protection:</strong> We never sell, rent, or share personal or financial details of creators, clients, or campaign users with unauthorized third parties.</li>
-                <li><strong>Secure Processing:</strong> All disbursements are routed through RBI-regulated banking and payment gateway partners with complete transaction reference tracking.</li>
-            </ul>
-        </div>
+        <h3 id="founderModalName" class="text-2xl font-black text-navy-900">Kuruva Vinod Kumar</h3>
+        <p id="founderModalRole" class="text-sm font-semibold text-blue-600 mt-0.5">Founder @ VK Tech Media Digital Marketing | Performance &amp; Regional Creator Growth</p>
+        <p id="founderModalLocation" class="text-xs text-slate-500 mt-1">Pattikonda, Kurnool District, Andhra Pradesh • Telugu &amp; Kannada Creator Networks</p>
 
-        <div class="policy-card" id="refund">
-            <h3>3. Payout, Refund &amp; Cancellation Policy</h3>
-            <ul>
-                <li><strong>Settlement Timeline:</strong> Verified influencer settlements and approved user cashback rewards are processed within 2 to 7 business days following conversion confirmation.</li>
-                <li><strong>Failed / Reversed Payouts:</strong> If a transfer fails due to an invalid UPI ID or bank detail entered by a beneficiary, the payout is re-initiated once updated details are verified.</li>
-                <li><strong>Advertiser Cancellations &amp; Refunds:</strong> Client campaign advances, GST components, and unutilized budgets are reconciled and refunded or adjusted strictly according to the signed campaign agreement.</li>
-            </ul>
+        <p id="founderModalBio" class="text-sm text-slate-600 leading-relaxed mt-4 pt-4 border-t border-slate-100"></p>
+
+        <div id="founderModalCredentials" class="mt-4 flex flex-wrap gap-2 text-xs font-semibold"></div>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a id="founderConnectBtn" href="#hero-form" onclick="document.getElementById('founderModal').classList.add('hidden')"
+            class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs sm:text-sm transition">
+            Connect for Campaigns →
+          </a>
+          <a id="founderLinkedinLink" href="#" target="_blank" rel="noopener noreferrer"
+            class="px-5 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-navy-900 font-bold text-xs sm:text-sm transition">
+            LinkedIn Profile ↗
+          </a>
         </div>
+      </div>
     </div>
-</div>
+  </div>
 
-<footer id="contact">
-    <div class="footer-grid">
+  <!-- FULL CREATOR DIRECTORY MODAL -->
+  <div id="directoryModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm overflow-y-auto">
+    <div class="min-h-screen px-4 py-6 sm:py-10 flex items-start justify-center">
+      <div class="bg-white w-full max-w-6xl rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+        <div class="bg-navy-900 text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 text-cyan-300 text-xs font-bold uppercase tracking-wider mb-2">VK Tech Media Creator Roster</div>
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight">All Partner Influencers (<span class="dynamic-network-count">500+</span> Network)</h2>
+            <p class="text-slate-300 text-xs sm:text-sm mt-1">Showing <span id="dirShowingCount" class="text-white font-bold">0</span> curated creator profiles.</p>
+          </div>
+          <button type="button" id="closeDirectoryBtn" class="self-end sm:self-center px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs sm:text-sm cursor-pointer transition">✕ Close Directory</button>
+        </div>
+
+        <div class="p-5 sm:p-6 bg-slate-50 border-b border-slate-200 grid sm:grid-cols-12 gap-3">
+          <div class="sm:col-span-5">
+            <input type="text" id="dirSearchInput" placeholder="Search creator name or @handle..." class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-blue-600" />
+          </div>
+          <div class="sm:col-span-4">
+            <select id="dirCategoryFilter" class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-blue-600">
+              <option value="ALL">All Categories / Niches</option>
+              <option value="Finance & Fintech">Finance &amp; Fintech</option>
+              <option value="Entertainment & Comedy">Entertainment &amp; Comedy</option>
+              <option value="Tech & Apps">Tech &amp; Apps</option>
+              <option value="Lifestyle & Fashion">Lifestyle &amp; Fashion</option>
+              <option value="Matrimony & Family">Matrimony &amp; Family</option>
+            </select>
+          </div>
+          <div class="sm:col-span-3">
+            <select id="dirLanguageFilter" class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-blue-600">
+              <option value="ALL">All Languages</option>
+              <option value="Telugu">Telugu</option>
+              <option value="Kannada">Kannada</option>
+              <option value="Hindi">Hindi</option>
+              <option value="Bilingual">Bilingual</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="p-6 sm:p-8 max-h-[68vh] overflow-y-auto">
+          <div id="allCreatorsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5"></div>
+          <div id="dirEmptyState" class="hidden text-center py-12">
+            <p class="text-slate-500 font-semibold text-base">No creators match your current search or filter.</p>
+            <button type="button" id="resetDirFiltersBtn" class="mt-3 px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold cursor-pointer">Reset Filters</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRIVATE CMS LOGIN MODAL (ONLY OPENS VIA ?admin=true OR #admin) -->
+  <div id="adminLoginModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative">
+      <button type="button" id="closeAdminLoginBtn" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold text-slate-600 cursor-pointer">✕</button>
+      <div class="w-12 h-12 rounded-2xl bg-navy-900 text-white flex items-center justify-center font-black text-xl mb-4">VK</div>
+      <h3 class="text-2xl font-extrabold text-navy-900">Workspace Access</h3>
+      <p class="text-slate-500 text-sm mt-1">Sign in to edit every section of VK Tech Media website &amp; creator network.</p>
+
+      <form id="adminLoginForm" class="space-y-4 mt-5">
         <div>
-            <h4>VK TECH MEDIA DIGITAL MARKETING</h4>
-            <p>Proprietor: Kuruva Vinod Kumar</p>
-            <p>MSME Udyam: UDYAM-AP-07-0112433</p>
-            <p>GSTIN: 37OVVPK4684L1Z5</p>
-            <p>Service Classification: SAC 998361 (Advertising Services)</p>
+          <label for="adminPasswordInput" class="block text-xs font-bold uppercase tracking-wide text-slate-700 mb-1.5">Access PIN</label>
+          <input type="password" id="adminPasswordInput" required placeholder="Enter access PIN"
+            class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-navy-900 text-sm font-semibold focus:bg-white focus:outline-none focus:ring-2 focus:ring-blue-600" />
+          <p id="loginErrorMsg" class="hidden text-xs text-rose-600 font-semibold mt-1.5">Incorrect PIN. Please try again.</p>
         </div>
-        <div>
-            <h4>Registered Office Address</h4>
-            <p>Door No. 10-96, Ground Floor,</p>
-            <p>Kondageri, Chakralla Road (Old Peta),</p>
-            <p>Pattikonda, Kurnool District,</p>
-            <p>Andhra Pradesh – 518380, India</p>
+        <div class="p-3 rounded-xl bg-blue-50 border border-blue-200 text-xs text-blue-800">
+          <strong>Default PIN:</strong> <code class="font-mono font-bold bg-white px-1.5 py-0.5 rounded border border-blue-200">vkadmin2026</code>
         </div>
-        <div>
-            <h4>Contact &amp; Compliance Support</h4>
-            <p>Email: kkuruvavinod@gmail.com</p>
-            <p>Phone: +91 6302825369 / +91 9705630282</p>
-            <p>Business Hours: Monday – Saturday, 10:00 AM – 6:30 PM IST</p>
-        </div>
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-navy-900 hover:bg-blue-600 text-white font-extrabold text-sm shadow-lg transition cursor-pointer">
+          Unlock Workspace →
+        </button>
+      </form>
     </div>
-    <div class="footer-bottom">
-        &copy; 2026 VK Tech Media Digital Marketing. All Rights Reserved.
-    </div>
-</footer>
+  </div>
 
+  <!-- =====================================================================
+       COMPREHENSIVE CMS WORKSPACE (EVERYTHING EDITABLE)
+       ===================================================================== -->
+  <div id="adminDashboardView" class="hidden min-h-screen bg-slate-100">
+    <header class="bg-navy-900 text-white sticky top-0 z-40 border-b border-slate-800 shadow-lg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span class="px-2.5 py-1 rounded-lg bg-orange-500 text-white font-black text-xs uppercase tracking-wider">CMS</span>
+          <span class="font-extrabold text-sm sm:text-lg tracking-tight">VK Tech Media Control Center</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="copyAdminUrlBtn" class="hidden sm:inline-flex px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-cyan-300 font-bold text-xs cursor-pointer">
+            Copy Private URL
+          </button>
+          <button type="button" id="backToLiveSiteBtn" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm transition cursor-pointer">
+            ← Live Website
+          </button>
+          <button type="button" id="adminLogoutBtn" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-rose-600 text-slate-200 hover:text-white font-bold text-xs transition cursor-pointer">
+            Logout
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+      <div class="flex flex-wrap gap-2 bg-white p-3 rounded-2xl border border-slate-200 shadow-xs">
+        <button type="button" data-admin-tab="tabCreators" class="admin-tab-btn px-4 py-2.5 rounded-xl bg-navy-900 text-white font-bold text-xs sm:text-sm cursor-pointer">1. Influencers (<span id="adminTabCreatorCount">0</span>)</button>
+        <button type="button" data-admin-tab="tabBrandHero" class="admin-tab-btn px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 font-bold text-xs sm:text-sm cursor-pointer">2. Brand, Hero &amp; Stats</button>
+        <button type="button" data-admin-tab="tabSections" class="admin-tab-btn px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 font-bold text-xs sm:text-sm cursor-pointer">3. Services, Why Us, ROI &amp; FAQ</button>
+        <button type="button" data-admin-tab="tabFounderFooter" class="admin-tab-btn px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 font-bold text-xs sm:text-sm cursor-pointer">4. Founder, Footer &amp; Webhook</button>
+        <button type="button" data-admin-tab="tabBackup" class="admin-tab-btn px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 hover:bg-slate-200 font-bold text-xs sm:text-sm cursor-pointer">5. Backup &amp; PIN</button>
+      </div>
+
+      <!-- TAB 1: INFLUENCERS -->
+      <div id="tabCreators" class="admin-tab-panel grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-5 bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between pb-4 border-b border-slate-100 mb-5">
+            <h3 id="creatorFormHeading" class="text-xl font-extrabold text-navy-900">Add New Influencer</h3>
+            <button type="button" id="cancelEditCreatorBtn" class="hidden px-3 py-1 rounded-lg bg-slate-100 text-xs font-bold text-slate-600 cursor-pointer">Cancel</button>
+          </div>
+
+          <form id="adminCreatorForm" class="space-y-4">
+            <input type="hidden" id="editCreatorId" value="" />
+            <div class="flex items-center gap-4 p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+              <div id="adminPhotoPreviewBox" class="w-16 h-16 rounded-2xl bg-navy-900 text-white flex items-center justify-center font-black text-xl overflow-hidden shrink-0">VK</div>
+              <div class="flex-1 min-w-0">
+                <label for="creatorPhotoUrl" class="block text-xs font-bold uppercase text-slate-700 mb-1">Photo Image URL</label>
+                <input type="url" id="creatorPhotoUrl" placeholder="https://i.ibb.co/xxxx/photo.jpg" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs font-medium" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Name *</label>
+                <input type="text" id="creatorName" required placeholder="e.g., K. Kalyan" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Handle *</label>
+                <input type="text" id="creatorHandle" required placeholder="@always__kalyan" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-3.5">
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Category</label>
+                <select id="creatorCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium">
+                  <option value="Finance & Fintech">Finance &amp; Fintech</option>
+                  <option value="Entertainment & Comedy">Entertainment &amp; Comedy</option>
+                  <option value="Tech & Apps">Tech &amp; Apps</option>
+                  <option value="Lifestyle & Fashion">Lifestyle &amp; Fashion</option>
+                  <option value="Matrimony & Family">Matrimony &amp; Family</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Language</label>
+                <select id="creatorLanguage" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium">
+                  <option value="Telugu">Telugu</option>
+                  <option value="Kannada">Kannada</option>
+                  <option value="Hindi">Hindi</option>
+                  <option value="Bilingual">Bilingual</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Followers *</label>
+                <input type="text" id="creatorFollowers" required placeholder="280K" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Avg Views *</label>
+                <input type="text" id="creatorAvgViews" required placeholder="95K Views" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Platform</label>
+                <select id="creatorPlatform" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium">
+                  <option value="Instagram">Instagram</option>
+                  <option value="YouTube">YouTube</option>
+                  <option value="Instagram & YouTube">Insta + YT</option>
+                </select>
+              </div>
+            </div>
+
+            <label class="flex items-center gap-2.5 p-3 rounded-2xl bg-blue-50 border border-blue-200 cursor-pointer">
+              <input type="checkbox" id="creatorFeatured" checked class="w-4 h-4 rounded text-blue-600" />
+              <span class="text-xs font-extrabold text-navy-900">Show on Home Page (Top 10 Featured)</span>
+            </label>
+
+            <button type="submit" id="saveCreatorSubmitBtn" class="w-full py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-extrabold text-sm shadow-lg cursor-pointer">+ Save Influencer</button>
+          </form>
+        </div>
+
+        <div class="lg:col-span-7 bg-white rounded-3xl p-6 border border-slate-200 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100 mb-5">
+            <h3 class="text-xl font-extrabold text-navy-900">Influencer Roster</h3>
+            <input type="text" id="adminRosterSearch" placeholder="Search roster..." class="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs font-medium" />
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-slate-200 text-[11px] font-extrabold uppercase text-slate-400">
+                  <th class="py-3 pr-3">Creator</th>
+                  <th class="py-3 px-3">Niche &amp; Lang</th>
+                  <th class="py-3 px-3">Reach</th>
+                  <th class="py-3 px-3 text-center">Home</th>
+                  <th class="py-3 pl-3 text-right">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="adminRosterTableBody" class="divide-y divide-slate-100 text-sm"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: BRAND, HERO & STATS -->
+      <div id="tabBrandHero" class="admin-tab-panel hidden bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+        <h3 class="text-xl font-extrabold text-navy-900">Brand Logo, Announcement, Hero &amp; Metrics</h3>
+
+        <form id="brandHeroForm" class="space-y-5">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-5">
+            <div id="adminLogoPreview"></div>
+            <div>
+              <span class="text-xs font-extrabold uppercase text-blue-600 block">Live Logo Preview</span>
+              <span id="previewBrandName" class="text-lg font-black text-navy-900 block">VK TECH MEDIA</span>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Custom Logo URL</label>
+              <input type="url" id="cmsLogoUrl" placeholder="https://..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Network Count Badge</label>
+              <input type="text" id="cmsNetworkCount" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Brand Title</label>
+              <input type="text" id="cmsBrandTitle" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Brand Subtitle</label>
+              <input type="text" id="cmsBrandSubtitle" required class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-medium" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-2 border-t border-slate-100">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Top Bar Badge</label>
+              <input type="text" id="cmsTopBadge" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Top Bar Message (plain text)</label>
+              <input type="text" id="cmsTopMsg" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Hero Headline</label>
+            <input type="text" id="cmsHeroHeadline" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Hero Tagline</label>
+            <textarea id="cmsHeroTagline" rows="2" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm"></textarea>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Hero 4 Checklist Items (one per line)</label>
+            <textarea id="cmsHeroChecklist" rows="4" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-mono"></textarea>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-4 pt-2 border-t border-slate-100">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Metric 1 Value</label>
+              <input type="text" id="cmsStat1Val" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold" />
+              <input type="text" id="cmsStat1Lbl" class="mt-1.5 w-full px-4 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Metric 2 Label</label>
+              <div class="px-4 py-2.5 rounded-xl bg-slate-100 text-sm font-bold text-slate-500">Uses Network Count</div>
+              <input type="text" id="cmsStat2Lbl" class="mt-1.5 w-full px-4 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Metric 3 Value</label>
+              <input type="text" id="cmsStat3Val" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold" />
+              <input type="text" id="cmsStat3Lbl" class="mt-1.5 w-full px-4 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs" />
+            </div>
+          </div>
+
+          <button type="submit" class="px-7 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm shadow-lg cursor-pointer">Save Brand &amp; Hero Changes</button>
+        </form>
+      </div>
+
+      <!-- TAB 3: SERVICES, WHY US, ROI & FAQ -->
+      <div id="tabSections" class="admin-tab-panel hidden space-y-8">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
+          <h3 class="text-xl font-extrabold text-navy-900">Services (4 Cards), Why Us Comparison &amp; ROI Multipliers</h3>
+          <form id="sectionsEditorForm" class="space-y-6">
+            <div id="cmsServicesInputs" class="grid md:grid-cols-2 gap-4"></div>
+
+            <div class="grid md:grid-cols-2 gap-4 pt-4 border-t border-slate-100">
+              <div>
+                <label class="block text-xs font-bold uppercase text-rose-600 mb-1">Traditional Agencies Cons (1 per line)</label>
+                <textarea id="cmsConsLines" rows="4" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-xs"></textarea>
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase text-emerald-700 mb-1">VK Tech Media Pros (1 per line)</label>
+                <textarea id="cmsProsLines" rows="4" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-xs"></textarea>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4 pt-4 border-t border-slate-100">
+              <div>
+                <span class="block text-xs font-extrabold text-navy-900 mb-1">Creator Reels (Reach / CVR)</span>
+                <input type="number" step="0.1" id="roiInfReach" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs mb-1.5" placeholder="Reach per ₹1" />
+                <input type="number" step="0.001" id="roiInfCvr" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs" placeholder="CVR e.g. 0.055" />
+              </div>
+              <div>
+                <span class="block text-xs font-extrabold text-navy-900 mb-1">Hybrid Ads+Reels (Reach / CVR)</span>
+                <input type="number" step="0.1" id="roiHybReach" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs mb-1.5" />
+                <input type="number" step="0.001" id="roiHybCvr" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs" />
+              </div>
+              <div>
+                <span class="block text-xs font-extrabold text-navy-900 mb-1">Pure CPA/Leads (Reach / CVR)</span>
+                <input type="number" step="0.1" id="roiCpaReach" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs mb-1.5" />
+                <input type="number" step="0.001" id="roiCpaCvr" class="w-full px-3 py-2 rounded-xl bg-slate-50 border border-slate-300 text-xs" />
+              </div>
+            </div>
+
+            <button type="submit" class="px-7 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm cursor-pointer">Save Services, Why Us &amp; ROI</button>
+          </form>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-5">
+          <h3 class="text-xl font-extrabold text-navy-900">Manage FAQs</h3>
+          <form id="addFaqForm" class="grid sm:grid-cols-12 gap-3">
+            <input type="text" id="newFaqQ" required placeholder="Question..." class="sm:col-span-5 px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            <input type="text" id="newFaqA" required placeholder="Answer..." class="sm:col-span-5 px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            <button type="submit" class="sm:col-span-2 py-2.5 px-4 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-extrabold text-xs cursor-pointer">+ Add FAQ</button>
+          </form>
+          <div id="adminFaqList" class="space-y-2.5"></div>
+        </div>
+      </div>
+
+      <!-- TAB 4: FOUNDER, FOOTER & WEBHOOK -->
+      <div id="tabFounderFooter" class="admin-tab-panel hidden bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+        <h3 class="text-xl font-extrabold text-navy-900 mb-5">Founder Card, Footer Details &amp; Lead Webhook</h3>
+        <form id="founderFooterForm" class="space-y-6">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Founder Full Name</label>
+              <input type="text" id="cmsFounderName" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Founder Headline / Role</label>
+              <input type="text" id="cmsFounderRole" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Founder Location</label>
+              <input type="text" id="cmsFounderLoc" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">LinkedIn URL</label>
+              <input type="url" id="cmsFounderLinkedin" placeholder="https://linkedin.com/in/..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Founder Photo URL</label>
+              <input type="url" id="cmsFounderPhoto" placeholder="https://..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Founder Cover Banner URL</label>
+              <input type="url" id="cmsFounderBanner" placeholder="https://..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Founder Bio</label>
+            <textarea id="cmsFounderBio" rows="3" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm"></textarea>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4 pt-4 border-t border-slate-100">
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Proprietor Name</label>
+              <input type="text" id="cmsProprietor" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Phone / WhatsApp (digits with 91)</label>
+              <input type="text" id="cmsPhoneDigits" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Registered Office Address</label>
+              <input type="text" id="cmsAddress" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">GSTIN</label>
+              <input type="text" id="cmsGstin" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-mono" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">MSME Udyam &amp; SAC</label>
+              <div class="grid grid-cols-2 gap-2">
+                <input type="text" id="cmsMsme" class="px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-xs font-mono" />
+                <input type="text" id="cmsSac" class="px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-xs font-mono" />
+              </div>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold uppercase text-slate-700 mb-1">Google Apps Script / Webhook URL for Lead Form (Optional)</label>
+              <input type="url" id="cmsWebhookUrl" placeholder="https://script.google.com/macros/s/.../exec" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-mono" />
+            </div>
+          </div>
+
+          <button type="submit" class="px-7 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-sm cursor-pointer">Save Founder, Footer &amp; Webhook</button>
+        </form>
+      </div>
+
+      <!-- TAB 5: BACKUP & PIN -->
+      <div id="tabBackup" class="admin-tab-panel hidden grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+          <h3 class="text-xl font-extrabold text-navy-900">Backup &amp; Restore</h3>
+          <div class="flex flex-wrap gap-3">
+            <button type="button" id="exportJsonBtn" class="px-5 py-3 rounded-xl bg-navy-900 hover:bg-blue-600 text-white font-bold text-xs sm:text-sm cursor-pointer">↓ Export Backup (.json)</button>
+            <label class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-navy-900 font-bold text-xs sm:text-sm cursor-pointer">
+              ↑ Import Backup (.json)
+              <input type="file" id="importJsonInput" accept=".json" class="hidden" />
+            </label>
+          </div>
+          <div class="pt-4 border-t border-slate-100">
+            <button type="button" id="resetDefaultDataBtn" class="text-xs font-bold text-rose-600 hover:underline cursor-pointer">Reset Entire Website to Default</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+          <h3 class="text-xl font-extrabold text-navy-900">Workspace PIN</h3>
+          <form id="changePinForm" class="space-y-3">
+            <input type="text" id="newAdminPinInput" required minlength="4" placeholder="New PIN (min 4 chars)" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm font-semibold" />
+            <button type="submit" class="px-5 py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs sm:text-sm cursor-pointer">Update PIN</button>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- PRIVACY & TERMS MODALS -->
+  <div id="privacyModal" class="modal-backdrop hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <h3 class="text-lg font-extrabold text-navy-900">Privacy Policy</h3>
+        <button type="button" class="close-modal-btn w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </div>
+      <p class="text-xs sm:text-sm text-slate-600 mt-4 leading-relaxed">
+        <strong>VK Tech Media Digital Marketing</strong> collects inquiry details and UTM attribution strictly for preparing influencer and performance marketing proposals. We never sell client or creator data.
+      </p>
+    </div>
+  </div>
+
+  <div id="termsModal" class="modal-backdrop hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <h3 class="text-lg font-extrabold text-navy-900">Terms &amp; Conditions</h3>
+        <button type="button" class="close-modal-btn w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center font-bold cursor-pointer">✕</button>
+      </div>
+      <p class="text-xs sm:text-sm text-slate-600 mt-4 leading-relaxed">
+        Campaigns are executed under agreed Insertion Orders and conversion tracking terms. Invoices are issued under GSTIN <strong>37OVVPK4684L1Z5</strong> (SAC 998361).
+      </p>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const STORAGE_KEY = 'vktechmedia_full_cms_v2';
+
+      const DEFAULT_STATE = {
+        adminPin: 'vkadmin2026',
+        webhookUrl: '',
+        brand: {
+          title: 'VK TECH MEDIA',
+          subtitle: 'Digital Marketing Agency',
+          logoUrl: '',
+          networkCount: '500+',
+          topBadge: 'Creator & CPA Network',
+          topMessage: 'Partner with Verified Regional Creators for High-ROI Influencer & Performance Campaigns!'
+        },
+        hero: {
+          pill: 'Influencer Marketing • Affiliate CPA • Performance Growth',
+          headline: 'Turn Regional Creators Into Verified Customers & Predictable Performance ROI',
+          tagline: 'VK Tech Media Digital Marketing connects high-growth fintech, consumer apps, and D2C brands with vetted Telugu & Kannada creators—powered by high-retention video scripting, affiliate CPA/CPL models, and sub-ID conversion tracking.',
+          checklist: [
+            'Influencer Marketing & Brand Reels',
+            'Performance Affiliate Marketing (CPA/CPL)',
+            'Hook-Engineered Video Scriptwriting',
+            'GST Registered & MSME Verified Agency'
+          ],
+          stat1Val: '10,000+',
+          stat1Lbl: 'Verified Conversions',
+          stat2Lbl: 'Active Creators',
+          stat3Val: '3.8x',
+          stat3Lbl: 'Avg. Campaign ROAS'
+        },
+        services: [
+          { title: 'Influencer Marketing', desc: 'End-to-end creator shortlisting, rate negotiation, and Instagram Reel / YouTube executions with direct regional creators.', tag: '500+ Regional Creators →' },
+          { title: 'Performance Affiliate (CPA)', desc: 'Outcome-driven CPA, CPL, and CPS campaigns for KYC completions, demat openings, and app installs with sub-ID tracking.', tag: 'Verified Conversions →' },
+          { title: 'Short-Form Scriptwriting', desc: 'Scroll-stopping 3-second hooks and native Telugu & Kannada storytelling scripts crafted to maximize bio-link clicks.', tag: 'Hook-Tested Scripts →' },
+          { title: 'Paid Amplification & Ads', desc: 'Scale winning creator reels with Meta Partnership Ads and high-intent search campaigns for sustained growth.', tag: 'Full-Funnel Scaling →' }
+        ],
+        whyUs: {
+          cons: [
+            'Focus on vanity reach & likes with zero accountability for verified conversions.',
+            'Multiple middleman markups on creator pricing and slow turnarounds.',
+            'Generic English scripts that fail to resonate with Tier-1 & Tier-2 regional audiences.',
+            'No sub-ID or creator-level postback tracking to identify which reel actually converted.'
+          ],
+          pros: [
+            'Performance-First DNA: Proven track record across fintech, EMI cards, demat & consumer apps.',
+            'Direct Creator Relationships: Work directly with Telugu & Kannada creators with zero middleman bloat.',
+            'In-House Script & Hook Lab: Native regional scripts engineered for high retention and action.',
+            'Transparent Attribution & GST Billing: Compliant SAC 998361 invoicing and clear settlement tracking.'
+          ]
+        },
+        roi: {
+          influencer: { reachPerRupee: 3.0, ctr: 0.028, cvr: 0.055 },
+          hybrid: { reachPerRupee: 2.2, ctr: 0.036, cvr: 0.068 },
+          cpa: { reachPerRupee: 1.5, ctr: 0.045, cvr: 0.085 }
+        },
+        faqs: [
+          { q: 'How quickly can we launch an influencer or affiliate campaign?', a: 'Once your offer link and target audience are confirmed, we shortlist matching regional creators, finalize scripts, and launch live reels within 72 hours.' },
+          { q: 'Do you offer both fixed Cost-Per-Reel and performance CPA models?', a: 'Yes! Depending on your product category, we structure Cost-Per-Reel brand drives, Pure CPA/CPL performance campaigns, or Hybrid models with unique sub-ID tracking.' },
+          { q: 'Are your invoices GST-compliant for corporate and agency accounting?', a: 'Yes. VK Tech Media Digital Marketing is a registered enterprise providing proper SAC 998361 tax invoicing.' }
+        ],
+        founder: {
+          name: 'Kuruva Vinod Kumar',
+          role: 'Founder & Proprietor @ VK Tech Media Digital Marketing | Influencer & Affiliate Growth',
+          location: 'Pattikonda, Kurnool District, Andhra Pradesh • Telugu & Kannada Creator Networks',
+          bio: 'Founder of VK Tech Media Digital Marketing, specializing in regional creator partnerships, high-retention short-form video scripts, and performance CPA/CPL affiliate campaigns across Telugu and Kannada markets.',
+          photoUrl: '',
+          bannerUrl: '',
+          linkedinUrl: 'https://www.linkedin.com'
+        },
+        footer: {
+          proprietor: 'Kuruva Vinod Kumar',
+          address: 'Ground Floor, 10-96, Old Peta, Pattikonda, Kurnool District, Andhra Pradesh – 518380, India',
+          phoneDigits: '919100960619',
+          phoneDisplay: '+91 91009 60619',
+          website: 'www.vktechmedia.online',
+          gstin: '37OVVPK4684L1Z5',
+          msme: 'UDYAM-AP-07-0112433',
+          sac: '998361'
+        },
+        creators: [
+          { id: 'cr_1', name: 'K. Kalyan', handle: '@always__kalyan', photoUrl: '', category: 'Entertainment & Comedy', language: 'Telugu', followers: '280K', avgViews: '95K Views', platform: 'Instagram', featured: true },
+          { id: 'cr_2', name: 'P. Shiva Ganesh', handle: '@funny_boy_ganesh_', photoUrl: '', category: 'Entertainment & Comedy', language: 'Telugu', followers: '210K', avgViews: '78K Views', platform: 'Instagram', featured: true },
+          { id: 'cr_3', name: 'Shaik Subahan', handle: '@shaiksubahan_', photoUrl: '', category: 'Finance & Fintech', language: 'Telugu', followers: '165K', avgViews: '62K Views', platform: 'Instagram', featured: true },
+          { id: 'cr_4', name: 'Sukanya T', handle: '@tattoochinna', photoUrl: '', category: 'Lifestyle & Fashion', language: 'Telugu', followers: '320K', avgViews: '110K Views', platform: 'Instagram', featured: true },
+          { id: 'cr_5', name: 'Ganesha P', handle: '@gani_yash', photoUrl: '', category: 'Finance & Fintech', language: 'Kannada', followers: '190K', avgViews: '68K Views', platform: 'Instagram', featured: true },
+          { id: 'cr_6', name: 'Raju Rudran', handle: '@raju_rudran_official', photoUrl: '', category: 'Tech & Apps', language: 'Telugu', followers: '150K', avgViews: '54K Views', platform: 'Instagram & YouTube', featured: true },
+          { id: 'cr_7', name: 'Venu Virat', handle: '@venu_virat_vlogs', photoUrl: '', category: 'Finance & Fintech', language: 'Telugu', followers: '135K', avgViews: '49K Views', platform: 'Instagram', featured: true },
+          { id: 'cr_8', name: 'Always Arya', handle: '@always_arya_official', photoUrl: '', category: 'Entertainment & Comedy', language: 'Telugu', followers: '240K', avgViews: '85K Views', platform: 'Instagram', featured: true },
+          { id: 'cr_9', name: 'Sneha Reddy', handle: '@snehareddy_finance', photoUrl: '', category: 'Finance & Fintech', language: 'Bilingual', followers: '175K', avgViews: '60K Views', platform: 'Instagram & YouTube', featured: true },
+          { id: 'cr_10', name: 'Karthik Gowda', handle: '@karthik_tech_kannada', photoUrl: '', category: 'Tech & Apps', language: 'Kannada', followers: '220K', avgViews: '82K Views', platform: 'YouTube', featured: true },
+          { id: 'cr_11', name: 'Divya Sri', handle: '@divyasri_lifestyle', photoUrl: '', category: 'Matrimony & Family', language: 'Telugu', followers: '140K', avgViews: '46K Views', platform: 'Instagram', featured: false },
+          { id: 'cr_12', name: 'Manoj Kumar', handle: '@manoj_smart_money', photoUrl: '', category: 'Finance & Fintech', language: 'Telugu', followers: '115K', avgViews: '41K Views', platform: 'Instagram', featured: false },
+          { id: 'cr_13', name: 'Raksha Shetty', handle: '@raksha_bengaluru', photoUrl: '', category: 'Lifestyle & Fashion', language: 'Kannada', followers: '260K', avgViews: '90K Views', platform: 'Instagram', featured: false },
+          { id: 'cr_14', name: 'Harsha Vardhan', handle: '@harsha_app_reviews', photoUrl: '', category: 'Tech & Apps', language: 'Bilingual', followers: '185K', avgViews: '64K Views', platform: 'YouTube', featured: false }
+        ]
+      };
+
+      function deepMerge(target, source) {
+        const out = { ...target };
+        for (const k in source) {
+          if (source[k] && typeof source[k] === 'object' && !Array.isArray(source[k])) {
+            out[k] = deepMerge(target[k] || {}, source[k]);
+          } else if (source[k] !== undefined) {
+            out[k] = source[k];
+          }
+        }
+        return out;
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+          return deepMerge(JSON.parse(JSON.stringify(DEFAULT_STATE)), JSON.parse(raw));
+        } catch {
+          return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        }
+      }
+
+      let appState = loadState();
+      let isAdminAuthenticated = false;
+
+      function saveState() {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      }
+
+      let toastTimer = null;
+      function showToast(msg, isError = false) {
+        const banner = document.getElementById('toastBanner');
+        const icon = document.getElementById('toastIcon');
+        document.getElementById('toastMessage').textContent = msg;
+        icon.textContent = isError ? '!' : '✓';
+        icon.className = isError
+          ? 'w-6 h-6 rounded-full bg-rose-500 text-white flex items-center justify-center text-xs font-black'
+          : 'w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs font-black';
+        banner.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => banner.classList.add('hidden'), 3000);
+      }
+
+      function escapeHtml(str) {
+        return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      }
+
+      function getInitials(name) {
+        const parts = (name || 'VK').trim().split(/\s+/);
+        return parts.length === 1 ? parts[0].substring(0, 2).toUpperCase() : (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+      }
+
+      const gradients = ['from-blue-600 to-indigo-700', 'from-navy-900 to-blue-700', 'from-orange-500 to-rose-600', 'from-emerald-600 to-teal-700', 'from-purple-600 to-indigo-700'];
+
+      function renderBrandAndHero() {
+        const { title, subtitle, logoUrl, networkCount, topBadge, topMessage } = appState.brand;
+        document.getElementById('pageMetaTitle').textContent = `${title} | Influencer, Affiliate & Performance Marketing Agency`;
+        document.getElementById('headerBrandTitle').textContent = title;
+        document.getElementById('headerBrandSubtitle').textContent = subtitle;
+        document.getElementById('footerBrandTitle').textContent = `${title} DIGITAL MARKETING`;
+        document.getElementById('previewBrandName').textContent = title;
+        document.getElementById('topBadgeText').textContent = topBadge;
+        document.getElementById('topAnnouncementText').innerHTML = `${escapeHtml(topMessage)} (<strong class="dynamic-network-count">${escapeHtml(networkCount)}</strong>)`;
+        document.querySelectorAll('.dynamic-network-count').forEach((el) => { el.textContent = networkCount; });
+
+        const monogram = `<div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-navy-900 via-blue-600 to-blue-500 flex items-center justify-center text-white font-black text-lg shadow-md">VK</div>`;
+        const customImg = (cls) => `<img src="${escapeHtml(logoUrl)}" alt="${escapeHtml(title)}" class="${cls} rounded-xl object-contain bg-white border border-slate-200 p-1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" /><div style="display:none;" class="w-10 h-10 rounded-xl bg-blue-600 items-center justify-center text-white font-black text-lg">VK</div>`;
+
+        document.getElementById('headerLogoContainer').innerHTML = logoUrl ? customImg('h-10 sm:h-11 w-auto max-w-[140px]') : monogram;
+        document.getElementById('footerLogoContainer').innerHTML = logoUrl ? customImg('h-10 w-auto max-w-[130px]') : `<div class="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center text-white font-black text-base">VK</div>`;
+        document.getElementById('adminLogoPreview').innerHTML = logoUrl ? customImg('h-14 w-auto max-w-[180px]') : `<div class="w-14 h-14 rounded-2xl bg-blue-600 flex items-center justify-center text-white font-black text-2xl">VK</div>`;
+
+        const h = appState.hero;
+        document.getElementById('heroPillText').innerHTML = `<span class="w-2.5 h-2.5 rounded-full bg-orange-500 animate-ping"></span><span>${escapeHtml(h.pill)}</span>`;
+        document.getElementById('heroHeadline').textContent = h.headline;
+        document.getElementById('heroTaglineText').textContent = h.tagline;
+        document.getElementById('heroChecklistContainer').innerHTML = (h.checklist || []).map((item) => `
+          <div class="flex items-center gap-2.5 text-sm font-semibold text-navy-800">
+            <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">✓</span>
+            <span>${escapeHtml(item)}</span>
+          </div>
+        `).join('');
+
+        document.getElementById('statConversionsVal').textContent = h.stat1Val;
+        document.getElementById('statConversionsLbl').textContent = h.stat1Lbl;
+        document.getElementById('statCreatorsLbl').textContent = h.stat2Lbl;
+        document.getElementById('statRoasVal').textContent = h.stat3Val;
+        document.getElementById('statRoasLbl').textContent = h.stat3Lbl;
+        document.getElementById('confirmOwnerName').textContent = appState.founder.name.split(' ').slice(-1)[0] || 'Vinod';
+      }
+
+      function buildCreatorCardHtml(creator, idx, isDirectory = false) {
+        const initials = getInitials(creator.name);
+        const grad = gradients[idx % gradients.length];
+        const safeName = escapeHtml(creator.name);
+        const safeHandle = escapeHtml(creator.handle.startsWith('@') ? creator.handle : '@' + creator.handle);
+        const avatarHtml = creator.photoUrl
+          ? `<img src="${escapeHtml(creator.photoUrl)}" alt="${safeName}" class="creator-avatar w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" /><div style="display:none;" class="w-full h-full bg-gradient-to-br ${grad} items-center justify-center text-white font-black text-2xl">${initials}</div>`
+          : `<div class="creator-avatar w-full h-full bg-gradient-to-br ${grad} flex items-center justify-center text-white font-black text-2xl">${initials}</div>`;
+
+        return `
+          <div class="creator-card bg-white rounded-3xl border border-slate-200/90 card-shadow hover:border-blue-500 transition overflow-hidden flex flex-col">
+            <div class="relative h-44 bg-slate-100 overflow-hidden">
+              ${avatarHtml}
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-900/75 via-transparent to-transparent"></div>
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-1.5">
+                <span class="px-2.5 py-1 rounded-full bg-white/95 text-navy-900 text-[10px] font-extrabold uppercase">${escapeHtml(creator.language)}</span>
+                ${creator.featured
+                  ? `<span class="px-2.5 py-1 rounded-full bg-orange-500 text-white text-[10px] font-extrabold uppercase">★ Featured</span>`
+                  : `<span class="px-2.5 py-1 rounded-full bg-navy-900/80 text-white text-[10px] font-bold">${escapeHtml(creator.platform || 'Instagram')}</span>`}
+              </div>
+              <div class="absolute bottom-3 left-3.5 right-3.5 text-white">
+                <h3 class="font-extrabold text-base leading-tight truncate">${safeName}</h3>
+                <p class="text-xs text-cyan-300 font-semibold truncate mt-0.5">${safeHandle}</p>
+              </div>
+            </div>
+            <div class="p-4 flex-1 flex flex-col justify-between space-y-3">
+              <span class="inline-block px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-[11px] font-bold w-fit">${escapeHtml(creator.category)}</span>
+              <div class="grid grid-cols-2 gap-2 pt-2 border-t border-slate-100 text-xs">
+                <div><span class="block text-[10px] font-bold uppercase text-slate-400">Audience</span><span class="font-extrabold text-navy-900">${escapeHtml(creator.followers)}</span></div>
+                <div class="text-right"><span class="block text-[10px] font-bold uppercase text-slate-400">Avg. Reach</span><span class="font-extrabold text-emerald-600">${escapeHtml(creator.avgViews)}</span></div>
+              </div>
+              ${isDirectory ? `<a href="#hero-form" onclick="document.getElementById('directoryModal').classList.add('hidden')" class="w-full py-2 rounded-xl bg-slate-100 hover:bg-blue-600 text-navy-900 hover:text-white font-bold text-xs text-center transition block">Book Creator →</a>` : ''}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderCreators() {
+        const featured = appState.creators.filter((c) => c.featured).slice(0, 10);
+        const displayList = featured.length > 0 ? featured : appState.creators.slice(0, 10);
+        document.getElementById('featuredCountLabel').textContent = displayList.length;
+        document.getElementById('totalProfilesLabel').textContent = appState.creators.length;
+        document.getElementById('viewMoreCountBadge').textContent = `${appState.creators.length} Listed / ${appState.brand.networkCount} Network`;
+        document.getElementById('featuredCreatorsGrid').innerHTML = displayList.map((c, idx) => buildCreatorCardHtml(c, idx, false)).join('');
+
+        document.getElementById('creatorAvatarStack').innerHTML = appState.creators.slice(0, 5).map((c, i) => {
+          if (c.photoUrl) return `<img src="${escapeHtml(c.photoUrl)}" class="w-10 h-10 rounded-full object-cover ring-2 ring-white" onerror="this.style.display='none'" />`;
+          return `<div class="w-10 h-10 rounded-full bg-gradient-to-br ${gradients[i % gradients.length]} text-white font-extrabold text-xs flex items-center justify-center ring-2 ring-white">${getInitials(c.name)}</div>`;
+        }).join('');
+
+        const search = document.getElementById('dirSearchInput').value.trim().toLowerCase();
+        const cat = document.getElementById('dirCategoryFilter').value;
+        const lang = document.getElementById('dirLanguageFilter').value;
+        const filtered = appState.creators.filter((c) => (!search || c.name.toLowerCase().includes(search) || c.handle.toLowerCase().includes(search)) && (cat === 'ALL' || c.category === cat) && (lang === 'ALL' || c.language === lang));
+        document.getElementById('dirShowingCount').textContent = filtered.length;
+        document.getElementById('allCreatorsGrid').innerHTML = filtered.map((c, idx) => buildCreatorCardHtml(c, idx, true)).join('');
+        document.getElementById('dirEmptyState').classList.toggle('hidden', filtered.length > 0);
+      }
+
+      function renderSectionsAndFaq() {
+        document.getElementById('servicesGrid').innerHTML = (appState.services || []).map((s) => `
+          <div class="bg-white rounded-2xl p-7 border border-slate-200/90 card-shadow hover:border-blue-500 transition">
+            <h3 class="text-lg font-extrabold text-navy-900 mb-2">${escapeHtml(s.title)}</h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-4">${escapeHtml(s.desc)}</p>
+            <span class="text-xs font-bold text-blue-600">${escapeHtml(s.tag)}</span>
+          </div>
+        `).join('');
+
+        document.getElementById('traditionalConsList').innerHTML = (appState.whyUs.cons || []).map((line) => `<li class="flex items-start gap-3"><span class="text-rose-500 font-bold">✕</span><span>${escapeHtml(line)}</span></li>`).join('');
+        document.getElementById('agencyProsList').innerHTML = (appState.whyUs.pros || []).map((line) => `<li class="flex items-start gap-3"><span class="text-emerald-400 font-bold">✓</span><span>${escapeHtml(line)}</span></li>`).join('');
+        document.getElementById('whyUsAgencyTitle').textContent = `${appState.brand.title} Digital Marketing`;
+
+        document.getElementById('faqAccordionContainer').innerHTML = (appState.faqs || []).map((item) => `
+          <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+            <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-navy-900 text-base cursor-pointer">
+              <span>${escapeHtml(item.q)}</span>
+              <span class="faq-icon text-blue-600 font-black transition-transform">⌄</span>
+            </button>
+            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-3">${escapeHtml(item.a)}</div>
+          </div>
+        `).join('');
+
+        document.querySelectorAll('.faq-toggle').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            btn.nextElementSibling.classList.toggle('hidden');
+          });
+        });
+      }
+
+      function renderFounderAndFooter() {
+        const f = appState.founder;
+        document.getElementById('founderModalName').textContent = f.name;
+        document.getElementById('founderModalRole').textContent = f.role;
+        document.getElementById('founderModalLocation').textContent = f.location;
+        document.getElementById('founderModalBio').textContent = f.bio;
+        document.getElementById('founderLinkedinLink').href = f.linkedinUrl || '#';
+
+        document.getElementById('founderBannerContainer').innerHTML = f.bannerUrl
+          ? `<img src="${escapeHtml(f.bannerUrl)}" class="w-full h-full object-cover" onerror="this.style.display='none'" />`
+          : '';
+        document.getElementById('founderAvatarContainer').innerHTML = f.photoUrl
+          ? `<img src="${escapeHtml(f.photoUrl)}" alt="${escapeHtml(f.name)}" class="w-full h-full object-cover" onerror="this.style.display='none'; this.parentElement.textContent='${getInitials(f.name)}'" />`
+          : getInitials(f.name);
+
+        const ft = appState.footer;
+        document.getElementById('founderModalCredentials').innerHTML = `
+          <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700">GSTIN: ${escapeHtml(ft.gstin)}</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700">MSME: ${escapeHtml(ft.msme)}</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700">SAC: ${escapeHtml(ft.sac)}</span>
+        `;
+
+        document.getElementById('footerAddressBlock').innerHTML = `<strong>Proprietor:</strong> ${escapeHtml(ft.proprietor)}<br><strong>Registered Office:</strong> ${escapeHtml(ft.address)}`;
+        document.getElementById('footerComplianceBadges').innerHTML = `
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700">GSTIN: ${escapeHtml(ft.gstin)}</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700">MSME Udyam: ${escapeHtml(ft.msme)}</span>
+          <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-200 border border-slate-700">SAC: ${escapeHtml(ft.sac)}</span>
+        `;
+        document.getElementById('footerContactLinks').innerHTML = `
+          <li>Website: <a href="https://${escapeHtml(ft.website)}" class="text-blue-400 hover:underline">${escapeHtml(ft.website)}</a></li>
+          <li>Phone / WhatsApp: <a href="tel:+${escapeHtml(ft.phoneDigits)}" class="text-slate-200 hover:underline">${escapeHtml(ft.phoneDisplay)}</a></li>
+          <li><button type="button" data-modal="privacyModal" class="open-modal-btn hover:text-white underline cursor-pointer">Privacy Policy</button></li>
+          <li><button type="button" data-modal="termsModal" class="open-modal-btn hover:text-white underline cursor-pointer">Terms &amp; Conditions</button></li>
+        `;
+        document.getElementById('footerCopyrightText').textContent = `© 2026 ${appState.brand.title} Digital Marketing. All Rights Reserved.`;
+        document.getElementById('floatingWhatsappLink').href = `https://wa.me/${ft.phoneDigits}?text=${encodeURIComponent('Hi ' + ft.proprietor + ', I want to discuss a campaign with ' + appState.brand.title + '.')}`;
+
+        document.querySelectorAll('.open-modal-btn').forEach((btn) => {
+          btn.addEventListener('click', () => document.getElementById(btn.getAttribute('data-modal')).classList.remove('hidden'));
+        });
+      }
+
+      // CMS Roster & Forms
+      function renderAdminRoster() {
+        document.getElementById('adminTabCreatorCount').textContent = appState.creators.length;
+        const q = document.getElementById('adminRosterSearch').value.trim().toLowerCase();
+        const rows = appState.creators.filter((c) => !q || c.name.toLowerCase().includes(q) || c.handle.toLowerCase().includes(q) || c.category.toLowerCase().includes(q));
+        document.getElementById('adminRosterTableBody').innerHTML = rows.map((c) => `
+          <tr>
+            <td class="py-3 pr-3"><div class="font-bold text-navy-900">${escapeHtml(c.name)}</div><div class="text-xs text-blue-600">${escapeHtml(c.handle)}</div></td>
+            <td class="py-3 px-3"><span class="block text-xs font-bold">${escapeHtml(c.category)}</span><span class="text-[11px] text-slate-400">${escapeHtml(c.language)}</span></td>
+            <td class="py-3 px-3"><span class="block text-xs font-extrabold">${escapeHtml(c.followers)}</span><span class="text-[11px] text-emerald-600">${escapeHtml(c.avgViews)}</span></td>
+            <td class="py-3 px-3 text-center">
+              <button type="button" data-toggle="${c.id}" class="cms-toggle-feat px-2.5 py-1 rounded-full text-[11px] font-extrabold cursor-pointer ${c.featured ? 'bg-orange-100 text-orange-700' : 'bg-slate-100 text-slate-500'}">
+                ${c.featured ? '★ Home' : 'Directory'}
+              </button>
+            </td>
+            <td class="py-3 pl-3 text-right space-x-1">
+              <button type="button" data-edit="${c.id}" class="cms-edit px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-bold cursor-pointer">Edit</button>
+              <button type="button" data-del="${c.id}" class="cms-del px-2.5 py-1 rounded-lg bg-rose-50 text-rose-600 text-xs font-bold cursor-pointer">Del</button>
+            </td>
+          </tr>
+        `).join('');
+
+        document.querySelectorAll('.cms-toggle-feat').forEach((b) => b.addEventListener('click', () => {
+          const item = appState.creators.find((x) => x.id === b.getAttribute('data-toggle'));
+          if (item) { item.featured = !item.featured; saveState(); refreshAll(); showToast('Updated visibility!'); }
+        }));
+        document.querySelectorAll('.cms-edit').forEach((b) => b.addEventListener('click', () => {
+          const item = appState.creators.find((x) => x.id === b.getAttribute('data-edit'));
+          if (!item) return;
+          document.getElementById('editCreatorId').value = item.id;
+          document.getElementById('creatorName').value = item.name;
+          document.getElementById('creatorHandle').value = item.handle;
+          document.getElementById('creatorPhotoUrl').value = item.photoUrl || '';
+          document.getElementById('creatorCategory').value = item.category;
+          document.getElementById('creatorLanguage').value = item.language;
+          document.getElementById('creatorFollowers').value = item.followers;
+          document.getElementById('creatorAvgViews').value = item.avgViews;
+          document.getElementById('creatorPlatform').value = item.platform || 'Instagram';
+          document.getElementById('creatorFeatured').checked = !!item.featured;
+          document.getElementById('creatorFormHeading').textContent = 'Edit Influencer';
+          document.getElementById('cancelEditCreatorBtn').classList.remove('hidden');
+        }));
+        document.querySelectorAll('.cms-del').forEach((b) => b.addEventListener('click', () => {
+          appState.creators = appState.creators.filter((x) => x.id !== b.getAttribute('data-del'));
+          saveState(); refreshAll(); showToast('Removed creator.');
+        }));
+      }
+
+      document.getElementById('adminRosterSearch').addEventListener('input', renderAdminRoster);
+
+      document.getElementById('adminCreatorForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const editId = document.getElementById('editCreatorId').value;
+        let handle = document.getElementById('creatorHandle').value.trim();
+        if (handle && !handle.startsWith('@')) handle = '@' + handle;
+        const rec = {
+          id: editId || 'cr_' + Date.now(),
+          name: document.getElementById('creatorName').value.trim(),
+          handle,
+          photoUrl: document.getElementById('creatorPhotoUrl').value.trim(),
+          category: document.getElementById('creatorCategory').value,
+          language: document.getElementById('creatorLanguage').value,
+          followers: document.getElementById('creatorFollowers').value.trim(),
+          avgViews: document.getElementById('creatorAvgViews').value.trim(),
+          platform: document.getElementById('creatorPlatform').value,
+          featured: document.getElementById('creatorFeatured').checked
+        };
+        if (editId) {
+          const i = appState.creators.findIndex((x) => x.id === editId);
+          if (i !== -1) appState.creators[i] = rec;
+        } else {
+          appState.creators.unshift(rec);
+        }
+        saveState();
+        e.target.reset();
+        document.getElementById('editCreatorId').value = '';
+        document.getElementById('creatorFormHeading').textContent = 'Add New Influencer';
+        document.getElementById('cancelEditCreatorBtn').classList.add('hidden');
+        refreshAll();
+        showToast('Saved influencer!');
+      });
+
+      document.getElementById('cancelEditCreatorBtn').addEventListener('click', () => {
+        document.getElementById('adminCreatorForm').reset();
+        document.getElementById('editCreatorId').value = '';
+        document.getElementById('creatorFormHeading').textContent = 'Add New Influencer';
+        document.getElementById('cancelEditCreatorBtn').classList.add('hidden');
+      });
+
+      function populateCmsForms() {
+        document.getElementById('cmsLogoUrl').value = appState.brand.logoUrl || '';
+        document.getElementById('cmsNetworkCount').value = appState.brand.networkCount;
+        document.getElementById('cmsBrandTitle').value = appState.brand.title;
+        document.getElementById('cmsBrandSubtitle').value = appState.brand.subtitle;
+        document.getElementById('cmsTopBadge').value = appState.brand.topBadge;
+        document.getElementById('cmsTopMsg').value = appState.brand.topMessage;
+
+        document.getElementById('cmsHeroHeadline').value = appState.hero.headline;
+        document.getElementById('cmsHeroTagline').value = appState.hero.tagline;
+        document.getElementById('cmsHeroChecklist').value = (appState.hero.checklist || []).join('\n');
+        document.getElementById('cmsStat1Val').value = appState.hero.stat1Val;
+        document.getElementById('cmsStat1Lbl').value = appState.hero.stat1Lbl;
+        document.getElementById('cmsStat2Lbl').value = appState.hero.stat2Lbl;
+        document.getElementById('cmsStat3Val').value = appState.hero.stat3Val;
+        document.getElementById('cmsStat3Lbl').value = appState.hero.stat3Lbl;
+
+        document.getElementById('cmsServicesInputs').innerHTML = appState.services.map((s, idx) => `
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <span class="text-xs font-extrabold text-blue-600">Service #${idx + 1}</span>
+            <input type="text" data-srv-title="${idx}" value="${escapeHtml(s.title)}" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs font-bold" />
+            <textarea data-srv-desc="${idx}" rows="2" class="w-full px-3 py-2 rounded-xl bg-white border border-slate-300 text-xs">${escapeHtml(s.desc)}</textarea>
+            <input type="text" data-srv-tag="${idx}" value="${escapeHtml(s.tag)}" class="w-full px-3 py-1.5 rounded-xl bg-white border border-slate-300 text-xs" />
+          </div>
+        `).join('');
+
+        document.getElementById('cmsConsLines').value = (appState.whyUs.cons || []).join('\n');
+        document.getElementById('cmsProsLines').value = (appState.whyUs.pros || []).join('\n');
+        document.getElementById('roiInfReach').value = appState.roi.influencer.reachPerRupee;
+        document.getElementById('roiInfCvr').value = appState.roi.influencer.cvr;
+        document.getElementById('roiHybReach').value = appState.roi.hybrid.reachPerRupee;
+        document.getElementById('roiHybCvr').value = appState.roi.hybrid.cvr;
+        document.getElementById('roiCpaReach').value = appState.roi.cpa.reachPerRupee;
+        document.getElementById('roiCpaCvr').value = appState.roi.cpa.cvr;
+
+        renderAdminFaqList();
+
+        document.getElementById('cmsFounderName').value = appState.founder.name;
+        document.getElementById('cmsFounderRole').value = appState.founder.role;
+        document.getElementById('cmsFounderLoc').value = appState.founder.location;
+        document.getElementById('cmsFounderLinkedin').value = appState.founder.linkedinUrl || '';
+        document.getElementById('cmsFounderPhoto').value = appState.founder.photoUrl || '';
+        document.getElementById('cmsFounderBanner').value = appState.founder.bannerUrl || '';
+        document.getElementById('cmsFounderBio').value = appState.founder.bio;
+
+        document.getElementById('cmsProprietor').value = appState.footer.proprietor;
+        document.getElementById('cmsPhoneDigits').value = appState.footer.phoneDigits;
+        document.getElementById('cmsAddress').value = appState.footer.address;
+        document.getElementById('cmsGstin').value = appState.footer.gstin;
+        document.getElementById('cmsMsme').value = appState.footer.msme;
+        document.getElementById('cmsSac').value = appState.footer.sac;
+        document.getElementById('cmsWebhookUrl').value = appState.webhookUrl || '';
+      }
+
+      function renderAdminFaqList() {
+        document.getElementById('adminFaqList').innerHTML = appState.faqs.map((item, idx) => `
+          <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start justify-between gap-3">
+            <div>
+              <div class="text-sm font-bold text-navy-900">${escapeHtml(item.q)}</div>
+              <div class="text-xs text-slate-600 mt-0.5">${escapeHtml(item.a)}</div>
+            </div>
+            <button type="button" data-faq-del="${idx}" class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-600 text-xs font-bold cursor-pointer">Delete</button>
+          </div>
+        `).join('');
+        document.querySelectorAll('[data-faq-del]').forEach((b) => b.addEventListener('click', () => {
+          appState.faqs.splice(parseInt(b.getAttribute('data-faq-del'), 10), 1);
+          saveState(); renderAdminFaqList(); renderSectionsAndFaq(); showToast('FAQ deleted.');
+        }));
+      }
+
+      document.getElementById('brandHeroForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        appState.brand.logoUrl = document.getElementById('cmsLogoUrl').value.trim();
+        appState.brand.networkCount = document.getElementById('cmsNetworkCount').value.trim() || '500+';
+        appState.brand.title = document.getElementById('cmsBrandTitle').value.trim() || 'VK TECH MEDIA';
+        appState.brand.subtitle = document.getElementById('cmsBrandSubtitle').value.trim();
+        appState.brand.topBadge = document.getElementById('cmsTopBadge').value.trim();
+        appState.brand.topMessage = document.getElementById('cmsTopMsg').value.trim();
+
+        appState.hero.headline = document.getElementById('cmsHeroHeadline').value.trim();
+        appState.hero.tagline = document.getElementById('cmsHeroTagline').value.trim();
+        appState.hero.checklist = document.getElementById('cmsHeroChecklist').value.split('\n').map((s) => s.trim()).filter(Boolean);
+        appState.hero.stat1Val = document.getElementById('cmsStat1Val').value.trim();
+        appState.hero.stat1Lbl = document.getElementById('cmsStat1Lbl').value.trim();
+        appState.hero.stat2Lbl = document.getElementById('cmsStat2Lbl').value.trim();
+        appState.hero.stat3Val = document.getElementById('cmsStat3Val').value.trim();
+        appState.hero.stat3Lbl = document.getElementById('cmsStat3Lbl').value.trim();
+        saveState(); refreshAll(); showToast('Brand & Hero saved!');
+      });
+
+      document.getElementById('sectionsEditorForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        appState.services = appState.services.map((s, idx) => ({
+          title: document.querySelector(`[data-srv-title="${idx}"]`).value.trim(),
+          desc: document.querySelector(`[data-srv-desc="${idx}"]`).value.trim(),
+          tag: document.querySelector(`[data-srv-tag="${idx}"]`).value.trim()
+        }));
+        appState.whyUs.cons = document.getElementById('cmsConsLines').value.split('\n').map((x) => x.trim()).filter(Boolean);
+        appState.whyUs.pros = document.getElementById('cmsProsLines').value.split('\n').map((x) => x.trim()).filter(Boolean);
+        appState.roi.influencer.reachPerRupee = parseFloat(document.getElementById('roiInfReach').value) || 3.0;
+        appState.roi.influencer.cvr = parseFloat(document.getElementById('roiInfCvr').value) || 0.055;
+        appState.roi.hybrid.reachPerRupee = parseFloat(document.getElementById('roiHybReach').value) || 2.2;
+        appState.roi.hybrid.cvr = parseFloat(document.getElementById('roiHybCvr').value) || 0.068;
+        appState.roi.cpa.reachPerRupee = parseFloat(document.getElementById('roiCpaReach').value) || 1.5;
+        appState.roi.cpa.cvr = parseFloat(document.getElementById('roiCpaCvr').value) || 0.085;
+        saveState(); refreshAll(); updateEstimator(); showToast('Sections & ROI saved!');
+      });
+
+      document.getElementById('addFaqForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const q = document.getElementById('newFaqQ').value.trim();
+        const a = document.getElementById('newFaqA').value.trim();
+        if (q && a) {
+          appState.faqs.push({ q, a });
+          saveState(); e.target.reset(); renderAdminFaqList(); renderSectionsAndFaq(); showToast('FAQ added!');
+        }
+      });
+
+      document.getElementById('founderFooterForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        appState.founder.name = document.getElementById('cmsFounderName').value.trim();
+        appState.founder.role = document.getElementById('cmsFounderRole').value.trim();
+        appState.founder.location = document.getElementById('cmsFounderLoc').value.trim();
+        appState.founder.linkedinUrl = document.getElementById('cmsFounderLinkedin').value.trim();
+        appState.founder.photoUrl = document.getElementById('cmsFounderPhoto').value.trim();
+        appState.founder.bannerUrl = document.getElementById('cmsFounderBanner').value.trim();
+        appState.founder.bio = document.getElementById('cmsFounderBio').value.trim();
+
+        const digits = document.getElementById('cmsPhoneDigits').value.replace(/\D/g, '') || '919100960619';
+        appState.footer.proprietor = document.getElementById('cmsProprietor').value.trim();
+        appState.footer.phoneDigits = digits;
+        appState.footer.phoneDisplay = '+' + digits.replace(/^91/, '91 ');
+        appState.footer.address = document.getElementById('cmsAddress').value.trim();
+        appState.footer.gstin = document.getElementById('cmsGstin').value.trim();
+        appState.footer.msme = document.getElementById('cmsMsme').value.trim();
+        appState.footer.sac = document.getElementById('cmsSac').value.trim();
+        appState.webhookUrl = document.getElementById('cmsWebhookUrl').value.trim();
+        saveState(); refreshAll(); showToast('Founder & Footer settings saved!');
+      });
+
+      // Private CMS Auth & Navigation
+      function openAdminPanel() {
+        if (isAdminAuthenticated) {
+          document.getElementById('publicSiteView').classList.add('hidden');
+          document.getElementById('adminDashboardView').classList.remove('hidden');
+          populateCmsForms();
+          renderAdminRoster();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else {
+          document.getElementById('loginErrorMsg').classList.add('hidden');
+          document.getElementById('adminPasswordInput').value = '';
+          document.getElementById('adminLoginModal').classList.remove('hidden');
+        }
+      }
+
+      document.getElementById('closeAdminLoginBtn').addEventListener('click', () => {
+        document.getElementById('adminLoginModal').classList.add('hidden');
+      });
+
+      document.getElementById('adminLoginForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (document.getElementById('adminPasswordInput').value.trim() === appState.adminPin) {
+          isAdminAuthenticated = true;
+          document.getElementById('adminLoginModal').classList.add('hidden');
+          openAdminPanel();
+          showToast('Unlocked CMS Workspace!');
+        } else {
+          document.getElementById('loginErrorMsg').classList.remove('hidden');
+        }
+      });
+
+      document.getElementById('backToLiveSiteBtn').addEventListener('click', () => {
+        document.getElementById('adminDashboardView').classList.add('hidden');
+        document.getElementById('publicSiteView').classList.remove('hidden');
+        refreshAll();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('adminLogoutBtn').addEventListener('click', () => {
+        isAdminAuthenticated = false;
+        document.getElementById('adminDashboardView').classList.add('hidden');
+        document.getElementById('publicSiteView').classList.remove('hidden');
+        showToast('Logged out.');
+      });
+
+      document.getElementById('copyAdminUrlBtn').addEventListener('click', () => {
+        const privateUrl = `${window.location.origin}${window.location.pathname}?admin=true`;
+        navigator.clipboard?.writeText(privateUrl);
+        showToast(`Copied: ${privateUrl}`);
+      });
+
+      document.querySelectorAll('.admin-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.admin-tab-btn').forEach((b) => {
+            b.classList.remove('bg-navy-900', 'text-white');
+            b.classList.add('bg-slate-100', 'text-slate-700');
+          });
+          btn.classList.remove('bg-slate-100', 'text-slate-700');
+          btn.classList.add('bg-navy-900', 'text-white');
+          document.querySelectorAll('.admin-tab-panel').forEach((p) => p.classList.add('hidden'));
+          document.getElementById(btn.getAttribute('data-admin-tab')).classList.remove('hidden');
+        });
+      });
+
+      // Modals & Directory
+      document.getElementById('openFounderModalBtn').addEventListener('click', () => document.getElementById('founderModal').classList.remove('hidden'));
+      document.getElementById('openDirectoryBtn').addEventListener('click', () => { renderCreators(); document.getElementById('directoryModal').classList.remove('hidden'); });
+      document.getElementById('footerOpenDirBtn').addEventListener('click', () => { renderCreators(); document.getElementById('directoryModal').classList.remove('hidden'); });
+      document.getElementById('floatCreatorsBtn').addEventListener('click', () => { renderCreators(); document.getElementById('directoryModal').classList.remove('hidden'); });
+      document.getElementById('closeDirectoryBtn').addEventListener('click', () => document.getElementById('directoryModal').classList.add('hidden'));
+      document.getElementById('dirSearchInput').addEventListener('input', renderCreators);
+      document.getElementById('dirCategoryFilter').addEventListener('change', renderCreators);
+      document.getElementById('dirLanguageFilter').addEventListener('change', renderCreators);
+      document.getElementById('resetDirFiltersBtn').addEventListener('click', () => {
+        document.getElementById('dirSearchInput').value = '';
+        document.getElementById('dirCategoryFilter').value = 'ALL';
+        document.getElementById('dirLanguageFilter').value = 'ALL';
+        renderCreators();
+      });
+
+      document.querySelectorAll('.close-modal-btn').forEach((b) => {
+        b.addEventListener('click', () => b.closest('.modal-backdrop').classList.add('hidden'));
+      });
+
+      document.querySelectorAll('.modal-backdrop').forEach((backdrop) => {
+        backdrop.addEventListener('click', (e) => {
+          if (e.target === backdrop) backdrop.classList.add('hidden');
+        });
+      });
+
+      // Lead Form + UTM + Optional Webhook
+      const params = new URLSearchParams(window.location.search);
+      const utmData = {
+        utm_source: params.get('utm_source') || 'direct',
+        utm_medium: params.get('utm_medium') || 'none',
+        utm_campaign: params.get('utm_campaign') || 'none',
+        utm_term: params.get('utm_term') || 'none',
+        adgroupid: params.get('adgroupid') || 'none',
+        creative: params.get('creative') || 'none',
+        submitted_at: new Date().toISOString()
+      };
+
+      let latestPayload = '';
+      document.getElementById('proposalForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const payload = {
+          lead: {
+            fullName: document.getElementById('fullName').value.trim(),
+            phone: document.getElementById('phone').value.trim(),
+            company: document.getElementById('company').value.trim(),
+            service: document.getElementById('service').value,
+            budget: document.getElementById('budget').value
+          },
+          attribution: utmData
+        };
+        latestPayload = JSON.stringify(payload, null, 2);
+        document.getElementById('confirmName').textContent = payload.lead.fullName;
+        document.getElementById('utmDebugOutput').textContent = latestPayload;
+        document.getElementById('proposalForm').classList.add('hidden');
+        document.getElementById('confirmationBox').classList.remove('hidden');
+
+        if (appState.webhookUrl) {
+          fetch(appState.webhookUrl, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          }).catch(() => {});
+        }
+      });
+
+      document.getElementById('copyPayloadBtn').addEventListener('click', () => {
+        navigator.clipboard?.writeText(latestPayload);
+        showToast('Copied JSON payload!');
+      });
+
+      document.getElementById('resetFormBtn').addEventListener('click', () => {
+        document.getElementById('proposalForm').reset();
+        document.getElementById('confirmationBox').classList.add('hidden');
+        document.getElementById('proposalForm').classList.remove('hidden');
+      });
+
+      // ROI Estimator
+      let activeMix = 'influencer';
+      const slider = document.getElementById('budgetSlider');
+      function updateEstimator() {
+        const budget = parseInt(slider.value, 10);
+        document.getElementById('budgetDisplay').textContent = '₹' + budget.toLocaleString('en-IN');
+        const m = appState.roi[activeMix];
+        const reach = budget * m.reachPerRupee;
+        const clicks = reach * m.ctr;
+        const conv = clicks * m.cvr;
+        document.getElementById('estReach').textContent = reach >= 100000 ? (reach / 100000).toFixed(1) + 'L+' : Math.round(reach).toLocaleString('en-IN');
+        document.getElementById('estClicks').textContent = Math.round(clicks).toLocaleString('en-IN');
+        document.getElementById('estConversions').textContent = Math.round(conv).toLocaleString('en-IN') + '+';
+      }
+
+      slider.addEventListener('input', updateEstimator);
+      document.querySelectorAll('.mix-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeMix = btn.getAttribute('data-mix');
+          document.querySelectorAll('.mix-btn').forEach((b) => {
+            b.classList.remove('border-2', 'border-blue-600', 'bg-blue-50', 'text-blue-700');
+            b.classList.add('border', 'border-slate-200', 'bg-white', 'text-slate-600');
+          });
+          btn.classList.remove('border', 'border-slate-200', 'bg-white', 'text-slate-600');
+          btn.classList.add('border-2', 'border-blue-600', 'bg-blue-50', 'text-blue-700');
+          updateEstimator();
+        });
+      });
+
+      // Backup & PIN
+      document.getElementById('exportJsonBtn').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(appState, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'vktechmedia-full-backup.json';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('Backup JSON exported!');
+      });
+
+      document.getElementById('importJsonInput').addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (evt) => {
+          try {
+            appState = deepMerge(JSON.parse(JSON.stringify(DEFAULT_STATE)), JSON.parse(evt.target.result));
+            saveState();
+            populateCmsForms();
+            refreshAll();
+            showToast('Backup restored!');
+          } catch {
+            showToast('Invalid JSON file.', true);
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      document.getElementById('resetDefaultDataBtn').addEventListener('click', () => {
+        appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+        saveState();
+        populateCmsForms();
+        refreshAll();
+        updateEstimator();
+        showToast('Reset to default!');
+      });
+
+      document.getElementById('changePinForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const pin = document.getElementById('newAdminPinInput').value.trim();
+        if (pin.length >= 4) {
+          appState.adminPin = pin;
+          saveState();
+          e.target.reset();
+          showToast('PIN updated!');
+        }
+      });
+
+      function refreshAll() {
+        renderBrandAndHero();
+        renderCreators();
+        renderSectionsAndFaq();
+        renderFounderAndFooter();
+        if (isAdminAuthenticated) renderAdminRoster();
+      }
+
+      refreshAll();
+      updateEstimator();
+
+      // Open private CMS login when visiting ?admin=true or #admin
+      if (params.get('admin') === 'true' || window.location.hash === '#admin') {
+        openAdminPanel();
+      }
+    });
+  </script>
 </body>
 </html>
